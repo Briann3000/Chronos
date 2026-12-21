@@ -1,0 +1,1455 @@
+[
+  {
+    "id": "egypt-unification-narmer",
+    "title": "Unification of Upper and Lower Egypt",
+    "description": "Upper and Lower Egypt were consolidated under a single pharaonic state, traditionally associated with King Narmer and documented on the Narmer Palette. This unification established the First Dynasty and a durable bureaucratic state along the Nile.",
+    "startYear": -3100,
+    "dateDisplay": "c. 3100 BCE",
+    "datePrecision": "approximate",
+    "category": "political",
+    "region": "north-africa",
+    "location": {
+      "name": "Memphis & Thinis, Nile Valley",
+      "modernCountry": "Egypt",
+      "region": "north-africa",
+      "latitude": 29.8447,
+      "longitude": 31.2509
+    },
+    "latitude": 29.8447,
+    "longitude": 31.2509,
+    "significance": "Marked the emergence of one of the world's earliest centralized territorial states and continuous written administrative traditions.",
+    "sources": [
+      {
+        "id": "src-unesco-gha-v2",
+        "title": "General History of Africa, Vol. II: Ancient Civilizations of Africa",
+        "authorOrInstitution": "UNESCO",
+        "year": 1981,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184265",
+        "type": "institution"
+      },
+      {
+        "id": "src-met-early-dynastic",
+        "title": "Egypt in the Predynastic and Early Dynastic Periods",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/edyn/hd_edyn.htm",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "egypt-great-pyramid-giza",
+    "title": "Construction of the Great Pyramid of Giza",
+    "description": "Built during the Fourth Dynasty for Pharaoh Khufu, the Great Pyramid at Giza mobilized tens of thousands of skilled laborers and state logistics, demonstrating advanced surveying, stone masonry, and astronomical alignment.",
+    "startYear": -2580,
+    "endYear": -2560,
+    "dateDisplay": "c. 2580–2560 BCE",
+    "datePrecision": "range",
+    "category": "cultural",
+    "region": "north-africa",
+    "location": {
+      "name": "Giza Plateau",
+      "modernCountry": "Egypt",
+      "region": "north-africa",
+      "latitude": 29.9792,
+      "longitude": 31.1342
+    },
+    "latitude": 29.9792,
+    "longitude": 31.1342,
+    "significance": "Demonstrated the Old Kingdom's capacity for large-scale civil engineering, mathematical precision, and state-organized labor.",
+    "sources": [
+      {
+        "id": "src-britannica-giza",
+        "title": "Pyramids of Giza",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Pyramids-of-Giza",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "nubia-kingdom-of-kerma",
+    "title": "Rise of the Kingdom of Kerma",
+    "description": "Centered near the Third Cataract of the Nile in Upper Nubia, Kerma developed into a powerful urban kingdom controlling trade in gold, ivory, ebony, and incense between sub-Saharan Africa and Egypt, characterized by monumental mudbrick deffufas.",
+    "startYear": -2500,
+    "endYear": -1500,
+    "dateDisplay": "c. 2500–1500 BCE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Kerma, Upper Nubia",
+      "modernCountry": "Sudan",
+      "region": "northeast-africa",
+      "latitude": 19.6008,
+      "longitude": 30.4097
+    },
+    "latitude": 19.6008,
+    "longitude": 30.4097,
+    "significance": "Established the earliest major Nubian state and a major corridor of Nile Valley commerce and political rivalry with Middle Kingdom Egypt.",
+    "sources": [
+      {
+        "id": "src-bm-kerma",
+        "title": "Kerma and the Kingdom of Kush",
+        "authorOrInstitution": "The British Museum",
+        "url": "https://www.britishmuseum.org/collection/galleries/egypt-and-sudan",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "egypt-hatshepsut-punt-expedition",
+    "title": "Hatshepsut's Maritime Expedition to Punt",
+    "description": "During her reign as Pharaoh of the Eighteenth Dynasty, Hatshepsut dispatched a Red Sea fleet to the Land of Punt in Northeast Africa, returning with myrrh trees, frankincense, gold, and exotic timber commemorated at Deir el-Bahari.",
+    "startYear": -1479,
+    "endYear": -1458,
+    "dateDisplay": "c. 1479–1458 BCE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "north-africa",
+    "location": {
+      "name": "Thebes & Red Sea Coast",
+      "modernCountry": "Egypt",
+      "region": "north-africa",
+      "latitude": 25.7383,
+      "longitude": 32.6065
+    },
+    "latitude": 25.7383,
+    "longitude": 32.6065,
+    "significance": "Documented long-distance maritime trade networks linking the Nile Valley with the Horn of Africa.",
+    "sources": [
+      {
+        "id": "src-met-hatshepsut",
+        "title": "Hatshepsut (r. ca. 1479–1458 B.C.)",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/hats/hd_hats.htm",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "egypt-kadesh-peace-treaty",
+    "title": "Battle of Kadesh and Egyptian–Hittite Peace Treaty",
+    "description": "Following the indecisive Battle of Kadesh (c. 1274 BCE), Pharaoh Ramesses II and Hittite King Hattusili III concluded a formal bilateral peace and mutual defense treaty (c. 1259 BCE), preserved in both Egyptian hieroglyphs and Akkadian cuneiform.",
+    "startYear": -1274,
+    "endYear": -1259,
+    "dateDisplay": "c. 1274–1259 BCE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "north-africa",
+    "location": {
+      "name": "Pi-Ramesses / Karnak (Treaty Inscription)",
+      "modernCountry": "Egypt",
+      "region": "north-africa",
+      "latitude": 25.7188,
+      "longitude": 32.6573
+    },
+    "latitude": 25.7188,
+    "longitude": 32.6573,
+    "significance": "Widely recognized as the oldest surviving international peace treaty with preserved versions from both signatory states.",
+    "sources": [
+      {
+        "id": "src-britannica-kadesh",
+        "title": "Battle of Kadesh",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Kadesh",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "carthage-founding",
+    "title": "Founding of Carthage",
+    "description": "Phoenician settlers from Tyre established Qart-Hadasht (Carthage) on the Gulf of Tunis. Strategically positioned at the crossroads of the western and eastern Mediterranean, it evolved into a major maritime republic.",
+    "startYear": -814,
+    "dateDisplay": "c. 814 BCE",
+    "datePrecision": "approximate",
+    "category": "political",
+    "region": "north-africa",
+    "location": {
+      "name": "Carthage, Gulf of Tunis",
+      "modernCountry": "Tunisia",
+      "region": "north-africa",
+      "latitude": 36.8528,
+      "longitude": 10.3233
+    },
+    "latitude": 36.8528,
+    "longitude": 10.3233,
+    "significance": "Created a dominant North African maritime and commercial power that shaped Mediterranean trade and geopolitics for over six centuries.",
+    "sources": [
+      {
+        "id": "src-unesco-carthage",
+        "title": "Archaeological Site of Carthage",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/37/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kush-25th-dynasty-piye",
+    "title": "Kushite Conquest of Egypt and the Twenty-Fifth Dynasty",
+    "description": "King Piye of Napata in Kush led a military and diplomatic campaign north through the Nile Valley, uniting Nubia and Egypt under the Twenty-Fifth Dynasty. Kushite rulers revived Old Kingdom temple architecture and artistic traditions.",
+    "startYear": -747,
+    "dateDisplay": "c. 747 BCE",
+    "datePrecision": "approximate",
+    "category": "political",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Napata (Jebel Barkal) & Thebes",
+      "modernCountry": "Sudan",
+      "region": "northeast-africa",
+      "latitude": 18.5356,
+      "longitude": 31.8292
+    },
+    "latitude": 18.5356,
+    "longitude": 31.8292,
+    "significance": "Unified the Nile Valley from the confluence of the Blue and White Niles to the Mediterranean under Nubian sovereignty.",
+    "sources": [
+      {
+        "id": "src-met-kush",
+        "title": "The Kushite Conquest of Egypt",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/kush/hd_kush.htm",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kush-shift-to-meroe",
+    "title": "Shift of the Kushite Royal Capital to Meroë",
+    "description": "Following Assyrian incursions into Egypt and a later Egyptian raid on Napata (593 BCE), the Kingdom of Kush centered its political and economic life farther south at Meroë, positioned near iron ore deposits, fertile savanna, and Red Sea routes.",
+    "startYear": -590,
+    "endYear": -300,
+    "dateDisplay": "c. 590–300 BCE",
+    "datePrecision": "range",
+    "category": "political",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Meroë, Island of Meroe",
+      "modernCountry": "Sudan",
+      "region": "northeast-africa",
+      "latitude": 16.9381,
+      "longitude": 33.7486
+    },
+    "latitude": 16.9381,
+    "longitude": 33.7486,
+    "significance": "Inaugurated the Meroitic era, marked by distinctive Nubian pyramids, queens regnant (kandakes), and independent cultural expression.",
+    "sources": [
+      {
+        "id": "src-unesco-meroe",
+        "title": "Archaeological Sites of the Island of Meroe",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1336/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "carthage-hanno-atlantic-voyage",
+    "title": "Hanno the Navigator's West African Coastal Expedition",
+    "description": "The Carthaginian navigator Hanno led a state-sponsored fleet through the Pillars of Hercules down the Atlantic coast of West Africa to establish trading posts and survey coastal geography, recorded in a surviving Greek translation of his periplus.",
+    "startYear": -500,
+    "dateDisplay": "c. 500 BCE",
+    "datePrecision": "approximate",
+    "category": "economic",
+    "region": "north-africa",
+    "location": {
+      "name": "Carthage to Atlantic Coast of Northwest Africa",
+      "modernCountry": "Tunisia / Morocco",
+      "region": "north-africa",
+      "latitude": 35.7595,
+      "longitude": -5.834
+    },
+    "latitude": 35.7595,
+    "longitude": -5.834,
+    "significance": "Provided one of the earliest recorded maritime accounts of the Atlantic coast of Africa.",
+    "sources": [
+      {
+        "id": "src-britannica-hanno",
+        "title": "Hanno (Carthaginian Explorer)",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Hanno",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "egypt-library-of-alexandria",
+    "title": "Founding of the Royal Library of Alexandria",
+    "description": "Under Ptolemaic rule in Egypt, the Mouseion and Library of Alexandria were established as a premier center of Mediterranean and African scholarship, attracting mathematicians, astronomers, and geographers including Eratosthenes.",
+    "startYear": -295,
+    "dateDisplay": "c. 295 BCE",
+    "datePrecision": "approximate",
+    "category": "scientific",
+    "region": "north-africa",
+    "location": {
+      "name": "Alexandria",
+      "modernCountry": "Egypt",
+      "region": "north-africa",
+      "latitude": 31.2001,
+      "longitude": 29.9187
+    },
+    "latitude": 31.2001,
+    "longitude": 29.9187,
+    "significance": "Became the foremost center of scientific inquiry in antiquity, including Eratosthenes' calculation of Earth's circumference using measurements from Syene (Aswan).",
+    "sources": [
+      {
+        "id": "src-britannica-alexandria",
+        "title": "Library of Alexandria",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Library-of-Alexandria",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "carthage-hannibal-second-punic-war",
+    "title": "Second Punic War and Hannibal's Alpine Campaign",
+    "description": "Carthaginian general Hannibal Barca marched an army of North African, Iberian, and allied troops—including war elephants—across the Pyrenees and Alps into Italy, challenging Roman dominance in the western Mediterranean.",
+    "startYear": -218,
+    "endYear": -201,
+    "dateDisplay": "218–201 BCE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "north-africa",
+    "location": {
+      "name": "Carthage & Western Mediterranean",
+      "modernCountry": "Tunisia",
+      "region": "north-africa",
+      "latitude": 36.8528,
+      "longitude": 10.3233
+    },
+    "latitude": 36.8528,
+    "longitude": 10.3233,
+    "significance": "Marked the decisive military struggle between Carthage and Rome for hegemony in the Mediterranean.",
+    "sources": [
+      {
+        "id": "src-britannica-punic",
+        "title": "Second Punic War",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Second-Punic-War",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kush-meroitic-script-ironworking",
+    "title": "Development of Meroitic Script and Ironworking at Meroë",
+    "description": "Kushite scribes developed the indigenous Meroitic writing system (in hieroglyphic and cursive forms) alongside extensive iron smelting furnaces at Meroë, reducing reliance on Egyptian script and supporting regional trade.",
+    "startYear": -200,
+    "endYear": 300,
+    "dateDisplay": "c. 200 BCE–300 CE",
+    "datePrecision": "range",
+    "category": "scientific",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Meroë",
+      "modernCountry": "Sudan",
+      "region": "northeast-africa",
+      "latitude": 16.9381,
+      "longitude": 33.7486
+    },
+    "latitude": 16.9381,
+    "longitude": 33.7486,
+    "significance": "Created one of Africa's earliest indigenous alphabetic/alphasyllabic scripts and a major ancient iron metallurgy center.",
+    "sources": [
+      {
+        "id": "src-unesco-gha-v2-meroe",
+        "title": "General History of Africa, Vol. II: The Civilization of Napata and Meroe",
+        "authorOrInstitution": "UNESCO",
+        "year": 1981,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184265",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "carthage-destruction-146bce",
+    "title": "Destruction of Carthage in the Third Punic War",
+    "description": "After a three-year siege, Roman forces under Scipio Aemilianus captured and razed Carthage, ending Carthaginian independence and establishing the Roman province of Africa.",
+    "startYear": -146,
+    "dateDisplay": "146 BCE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "north-africa",
+    "location": {
+      "name": "Carthage",
+      "modernCountry": "Tunisia",
+      "region": "north-africa",
+      "latitude": 36.8528,
+      "longitude": 10.3233
+    },
+    "latitude": 36.8528,
+    "longitude": 10.3233,
+    "significance": "Ended Punic political sovereignty and ushered in centuries of Roman provincial administration across coastal North Africa.",
+    "sources": [
+      {
+        "id": "src-britannica-third-punic",
+        "title": "Third Punic War",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Third-Punic-War",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "aksum-emergence-red-sea-trade",
+    "title": "Emergence of the Kingdom of Aksum and Adulis Port Trade",
+    "description": "Centered in the northern Ethiopian and Eritrean highlands, the Kingdom of Aksum rose to prominence through its Red Sea port of Adulis, connecting the African interior with the Roman Mediterranean, Arabia, and India.",
+    "startYear": 100,
+    "dateDisplay": "c. 100 CE",
+    "datePrecision": "approximate",
+    "category": "economic",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Aksum & Port of Adulis",
+      "modernCountry": "Ethiopia / Eritrea",
+      "region": "northeast-africa",
+      "latitude": 14.1211,
+      "longitude": 38.7234
+    },
+    "latitude": 14.1211,
+    "longitude": 38.7234,
+    "significance": "Positioned Aksum as one of the major international trading powers of late antiquity, noted in the Periplus of the Erythraean Sea.",
+    "sources": [
+      {
+        "id": "src-met-aksum",
+        "title": "The Kingdom of Aksum",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/aksu_1/hd_aksu_1.htm",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "aksum-gold-coinage-endubis",
+    "title": "Minting of Aksumite Gold Coinage under King Endubis",
+    "description": "King Endubis initiated the minting of gold, silver, and bronze coins bearing Greek inscriptions and Aksumite royal symbols, making Aksum the first sub-Saharan African state to issue its own international coinage.",
+    "startYear": 270,
+    "dateDisplay": "c. 270 CE",
+    "datePrecision": "approximate",
+    "category": "economic",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Aksum",
+      "modernCountry": "Ethiopia",
+      "region": "northeast-africa",
+      "latitude": 14.1211,
+      "longitude": 38.7234
+    },
+    "latitude": 14.1211,
+    "longitude": 38.7234,
+    "significance": "Signaled Aksum's monetary sovereignty and integration into high-value Red Sea and Indian Ocean commerce.",
+    "sources": [
+      {
+        "id": "src-bm-aksum-coins",
+        "title": "Coinage of the Kingdom of Aksum",
+        "authorOrInstitution": "The British Museum",
+        "url": "https://www.britishmuseum.org/collection",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "aksum-ezana-christianity",
+    "title": "Adoption of Christianity under King Ezana of Aksum",
+    "description": "King Ezana adopted Christianity as the official religion of Aksum following the ministry of Frumentius, replacing pre-Christian crescent-and-disc emblems with the cross on Aksumite coins and monumental Ge'ez inscriptions.",
+    "startYear": 330,
+    "dateDisplay": "c. 330 CE",
+    "datePrecision": "approximate",
+    "category": "religious",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Aksum",
+      "modernCountry": "Ethiopia",
+      "region": "northeast-africa",
+      "latitude": 14.1211,
+      "longitude": 38.7234
+    },
+    "latitude": 14.1211,
+    "longitude": 38.7234,
+    "significance": "Laid the enduring ecclesiastical and literary foundation of the Ethiopian Orthodox Tewahedo Church.",
+    "sources": [
+      {
+        "id": "src-unesco-aksum",
+        "title": "Aksum World Heritage Dossier",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/15/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "swahili-kilwa-kisiwani-rise",
+    "title": "Rise of Kilwa Kisiwani and Swahili Indian Ocean Trade",
+    "description": "The island city-state of Kilwa Kisiwani emerged as a leading Swahili commercial hub, linking inland gold fields of Southern Africa with Arab, Persian, Indian, and Chinese maritime merchants via monsoon trade winds.",
+    "startYear": 1000,
+    "endYear": 1500,
+    "dateDisplay": "c. 1000–1500 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "location": {
+      "name": "Kilwa Kisiwani",
+      "modernCountry": "Tanzania",
+      "region": "east-africa",
+      "latitude": -8.9597,
+      "longitude": 39.5128
+    },
+    "latitude": -8.9597,
+    "longitude": 39.5128,
+    "significance": "Anchored the cosmopolitan Swahili coast civilization, fostering coral-stone urbanism, Kiswahili language, and Indian Ocean commerce.",
+    "sources": [
+      {
+        "id": "src-unesco-kilwa",
+        "title": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/144/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "great-zimbabwe-stone-city",
+    "title": "Monumental Stone Construction of Great Zimbabwe",
+    "description": "Shona builders constructed the dry-stone granite enclosures of Great Zimbabwe—including the Hill Complex and the Great Enclosure—without mortar, creating the capital of a prosperous inland kingdom.",
+    "startYear": 1100,
+    "endYear": 1450,
+    "dateDisplay": "c. 1100–1450 CE",
+    "datePrecision": "range",
+    "category": "cultural",
+    "region": "southern-africa",
+    "location": {
+      "name": "Great Zimbabwe, Masvingo",
+      "modernCountry": "Zimbabwe",
+      "region": "southern-africa",
+      "latitude": -20.2675,
+      "longitude": 30.9333
+    },
+    "latitude": -20.2675,
+    "longitude": 30.9333,
+    "significance": "Stands as the largest pre-colonial stone architectural complex in sub-Saharan Africa and a testament to indigenous Southern African statecraft.",
+    "sources": [
+      {
+        "id": "src-unesco-gz",
+        "title": "Great Zimbabwe National Monument",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/364/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "ethiopia-lalibela-churches",
+    "title": "Excavation of the Rock-Hewn Churches of Lalibela",
+    "description": "Under the Zagwe dynasty, notably King Gebre Mesqel Lalibela, eleven monolithic and semi-monolithic churches were carved downward out of solid volcanic tuff in the Ethiopian highlands as a pilgrimage center.",
+    "startYear": 1181,
+    "endYear": 1221,
+    "dateDisplay": "c. 1181–1221 CE",
+    "datePrecision": "range",
+    "category": "religious",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Lalibela, Amhara Region",
+      "modernCountry": "Ethiopia",
+      "region": "northeast-africa",
+      "latitude": 12.0319,
+      "longitude": 39.0472
+    },
+    "latitude": 12.0319,
+    "longitude": 39.0472,
+    "significance": "Remains an extraordinary achievement of subterranean monolithic architecture and a living center of Ethiopian Christian pilgrimage.",
+    "sources": [
+      {
+        "id": "src-unesco-lalibela",
+        "title": "Rock-Hewn Churches, Lalibela",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/18/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "mali-battle-of-kirina",
+    "title": "Battle of Kirina and Founding of the Mali Empire",
+    "description": "Sundiata Keita led a coalition of Mandinka chiefdoms to defeat Sumanguru Kante of Sosso at Kirina, founding the Mali Empire and establishing a confederated political framework remembered in the oral epic of Sundiata.",
+    "startYear": 1235,
+    "dateDisplay": "c. 1235 CE",
+    "datePrecision": "approximate",
+    "category": "political",
+    "region": "west-africa",
+    "location": {
+      "name": "Kirina, Upper Niger Valley",
+      "modernCountry": "Mali",
+      "region": "west-africa",
+      "latitude": 12.2333,
+      "longitude": -8.1333
+    },
+    "latitude": 12.2333,
+    "longitude": -8.1333,
+    "significance": "Launched West Africa's premier medieval empire, controlling trans-Saharan gold and salt routes for over two centuries.",
+    "sources": [
+      {
+        "id": "src-unesco-gha-v4",
+        "title": "General History of Africa, Vol. IV: Africa from the Twelfth to the Sixteenth Century",
+        "authorOrInstitution": "UNESCO",
+        "year": 1984,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184287",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "great-zimbabwe-gold-trade-peak",
+    "title": "Peak of Great Zimbabwe's Gold and Ivory Trade Network",
+    "description": "Great Zimbabwe served as the inland nexus exporting alluvial gold and ivory toward Sofala and Kilwa on the Indian Ocean coast, evidenced archaeologically by imported Persian ceramics, Chinese celadon, and glass beads.",
+    "startYear": 1250,
+    "endYear": 1450,
+    "dateDisplay": "c. 1250–1450 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "southern-africa",
+    "location": {
+      "name": "Great Zimbabwe & Sofala Corridor",
+      "modernCountry": "Zimbabwe / Mozambique",
+      "region": "southern-africa",
+      "latitude": -20.2675,
+      "longitude": 30.9333
+    },
+    "latitude": -20.2675,
+    "longitude": 30.9333,
+    "significance": "Integrated the Southern African plateau into long-distance Indian Ocean trade systems.",
+    "sources": [
+      {
+        "id": "src-met-gz",
+        "title": "Great Zimbabwe (11th–15th century)",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/zimb/hd_zimb.htm",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "ethiopia-solomonic-restoration",
+    "title": "Restoration of the Solomonic Dynasty under Yekuno Amlak",
+    "description": "Yekuno Amlak overthrew the Zagwe dynasty and founded the Solomonic dynasty of Ethiopia, legitimized through the Kebra Nagast narrative and governing the Ethiopian highlands for seven centuries.",
+    "startYear": 1270,
+    "dateDisplay": "1270 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Amhara Highlands",
+      "modernCountry": "Ethiopia",
+      "region": "northeast-africa",
+      "latitude": 11.13,
+      "longitude": 39.6333
+    },
+    "latitude": 11.13,
+    "longitude": 39.6333,
+    "significance": "Established one of the longest-reigning royal dynasties in world history, lasting until 1974.",
+    "sources": [
+      {
+        "id": "src-britannica-solomonic",
+        "title": "Yekuno Amlak",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Yekuno-Amlak",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "swahili-husuni-kubwa-kilwa",
+    "title": "Construction of Husuni Kubwa Palace at Kilwa",
+    "description": "Sultan al-Hasan ibn Sulaiman built the monumental coral-stone palace and commercial complex of Husuni Kubwa at Kilwa Kisiwani, visited and praised by the Moroccan traveler Ibn Battuta in 1331.",
+    "startYear": 1310,
+    "endYear": 1333,
+    "dateDisplay": "c. 1310–1333 CE",
+    "datePrecision": "range",
+    "category": "cultural",
+    "region": "east-africa",
+    "location": {
+      "name": "Kilwa Kisiwani",
+      "modernCountry": "Tanzania",
+      "region": "east-africa",
+      "latitude": -8.955,
+      "longitude": 39.518
+    },
+    "latitude": -8.955,
+    "longitude": 39.518,
+    "significance": "Represented the architectural zenith of medieval Swahili stone-town design and maritime wealth.",
+    "sources": [
+      {
+        "id": "src-unesco-kilwa-palace",
+        "title": "Ruins of Kilwa Kisiwani",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/144/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "mali-mansa-musa-pilgrimage",
+    "title": "Mansa Musa's Pilgrimage to Mecca",
+    "description": "Emperor Mansa Musa of Mali undertook a famed trans-Saharan hajj through Cairo to Mecca with a vast retinue and substantial gold reserves, elevating Mali's diplomatic profile across the Islamic world and European cartography, including the 1375 Catalan Atlas.",
+    "startYear": 1324,
+    "endYear": 1325,
+    "dateDisplay": "1324–1325 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "west-africa",
+    "location": {
+      "name": "Niani to Cairo & Mecca",
+      "modernCountry": "Mali / Guinea",
+      "region": "west-africa",
+      "latitude": 11.3833,
+      "longitude": -8.3833
+    },
+    "latitude": 11.3833,
+    "longitude": -8.3833,
+    "significance": "Broadcast West Africa's economic vitality across Eurasia and stimulated architectural and scholarly patronage in Timbuktu and Gao.",
+    "sources": [
+      {
+        "id": "src-britannica-musa",
+        "title": "Musa I of Mali",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Musa-I-of-Mali",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "mali-timbuktu-sankore-scholarship",
+    "title": "Flourishing of Timbuktu and the Sankore Scholarly Tradition",
+    "description": "Anchored by the Sankore, Djinguereber, and Sidi Yahya mosques, Timbuktu became a renowned West African center of Islamic jurisprudence, astronomy, history, and manuscript preservation under Mali and Songhai patronage.",
+    "startYear": 1325,
+    "endYear": 1591,
+    "dateDisplay": "c. 1325–1591 CE",
+    "datePrecision": "range",
+    "category": "scientific",
+    "region": "west-africa",
+    "location": {
+      "name": "Timbuktu",
+      "modernCountry": "Mali",
+      "region": "west-africa",
+      "latitude": 16.7666,
+      "longitude": -3.0026
+    },
+    "latitude": 16.7666,
+    "longitude": -3.0026,
+    "significance": "Produced and preserved hundreds of thousands of manuscripts spanning law, medicine, poetry, and astronomy.",
+    "sources": [
+      {
+        "id": "src-unesco-timbuktu",
+        "title": "Timbuktu World Heritage Site",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kongo-kingdom-founding",
+    "title": "Founding of the Kingdom of Kongo",
+    "description": "Lukeni lua Nimi united polities south of the lower Congo River to establish the Kingdom of Kongo with its capital at M'banza-Kongo, governed through provincial nobility and a structured fiscal and judicial system.",
+    "startYear": 1390,
+    "dateDisplay": "c. 1390 CE",
+    "datePrecision": "approximate",
+    "category": "political",
+    "region": "central-africa",
+    "location": {
+      "name": "M'banza-Kongo",
+      "modernCountry": "Angola / DR Congo",
+      "region": "central-africa",
+      "latitude": -6.267,
+      "longitude": 14.2401
+    },
+    "latitude": -6.267,
+    "longitude": 14.2401,
+    "significance": "Became the most influential centralized kingdom in west-central Africa prior to European colonization.",
+    "sources": [
+      {
+        "id": "src-unesco-mbanza-kongo",
+        "title": "Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1511/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "songhai-sunni-ali-timbuktu",
+    "title": "Sunni Ali's Capture of Timbuktu and Expansion of Songhai",
+    "description": "Sunni Ali of Gao expanded Songhai into an imperial power across the Niger Bend by capturing Timbuktu (1468) and later Djenné, deploying riverine fleets and cavalry to control key Sahelian trade corridors.",
+    "startYear": 1468,
+    "dateDisplay": "1468 CE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "west-africa",
+    "location": {
+      "name": "Gao & Timbuktu, Niger Bend",
+      "modernCountry": "Mali",
+      "region": "west-africa",
+      "latitude": 16.2666,
+      "longitude": -0.05
+    },
+    "latitude": 16.2666,
+    "longitude": -0.05,
+    "significance": "Marked the political transition from Mali's hegemony to the largest empire in pre-colonial West African history.",
+    "sources": [
+      {
+        "id": "src-britannica-songhai",
+        "title": "Songhai Empire",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Songhai-empire",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kongo-portugal-diplomatic-contact",
+    "title": "First Diplomatic Contact between Kongo and Portugal",
+    "description": "Portuguese navigator Diogo Cão reached the mouth of the Congo River, initiating formal diplomatic exchanges between Manikongo Nzinga a Nkuwu and the Portuguese crown, including Kongolese envoys sent to Lisbon.",
+    "startYear": 1483,
+    "dateDisplay": "1483 CE",
+    "datePrecision": "exact",
+    "category": "diplomatic",
+    "region": "central-africa",
+    "location": {
+      "name": "Soyo & M'banza-Kongo",
+      "modernCountry": "Angola",
+      "region": "central-africa",
+      "latitude": -6.1349,
+      "longitude": 12.3689
+    },
+    "latitude": -6.1349,
+    "longitude": 12.3689,
+    "significance": "Opened sustained Afro-European diplomacy, religious exchange, and eventually fraught conflicts over Atlantic trade.",
+    "sources": [
+      {
+        "id": "src-met-kongo",
+        "title": "Kongo: Power and Majesty",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/exhibitions/listings/2015/kongo",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "songhai-askia-muhammad-reforms",
+    "title": "Reign of Askia Muhammad I and Songhai Administrative Reforms",
+    "description": "Askia Muhammad Ture centralized Songhai governance into provinces, standardized weights and measures, patronized Timbuktu scholars, and maintained diplomatic ties across North Africa and the Middle East.",
+    "startYear": 1493,
+    "endYear": 1528,
+    "dateDisplay": "1493–1528 CE",
+    "datePrecision": "range",
+    "category": "political",
+    "region": "west-africa",
+    "location": {
+      "name": "Gao, Songhai Empire",
+      "modernCountry": "Mali",
+      "region": "west-africa",
+      "latitude": 16.2666,
+      "longitude": -0.05
+    },
+    "latitude": 16.2666,
+    "longitude": -0.05,
+    "significance": "Consolidated Songhai's bureaucratic apparatus and golden age of Sahelian scholarship.",
+    "sources": [
+      {
+        "id": "src-unesco-askia",
+        "title": "Tomb of Askia",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1139/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "swahili-portuguese-disruption",
+    "title": "Portuguese Arrival and Disruption on the Swahili Coast",
+    "description": "Following Vasco da Gama's 1498 voyage around the Cape of Good Hope, Portuguese naval expeditions bombarded and occupied key Swahili ports including Kilwa and Mombasa in 1505 to assert control over Indian Ocean trade.",
+    "startYear": 1498,
+    "endYear": 1505,
+    "dateDisplay": "1498–1505 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "location": {
+      "name": "Mombasa, Malindi & Kilwa",
+      "modernCountry": "Kenya / Tanzania",
+      "region": "east-africa",
+      "latitude": -4.0435,
+      "longitude": 39.6682
+    },
+    "latitude": -4.0435,
+    "longitude": 39.6682,
+    "significance": "Disrupted centuries-old autonomous Swahili maritime trade networks and initiated two centuries of coastal contestation.",
+    "sources": [
+      {
+        "id": "src-unesco-fort-jesus",
+        "title": "Fort Jesus, Mombasa",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1295/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kongo-afonso-letters-1526",
+    "title": "Reign of Afonso I and Diplomatic Letters Protesting the Slave Trade",
+    "description": "King Afonso I (Mvemba a Nzinga) promoted literacy and Christianity in Kongo while writing formal diplomatic letters in 1526 to King João III of Portugal protesting the illegal enslavement of Kongolese subjects by European traders.",
+    "startYear": 1506,
+    "endYear": 1543,
+    "dateDisplay": "1506–1543 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "central-africa",
+    "location": {
+      "name": "M'banza-Kongo",
+      "modernCountry": "Angola",
+      "region": "central-africa",
+      "latitude": -6.267,
+      "longitude": 14.2401
+    },
+    "latitude": -6.267,
+    "longitude": 14.2401,
+    "significance": "Provides rare primary African diplomatic documentation confronting the destabilizing expansion of the early transatlantic slave trade.",
+    "sources": [
+      {
+        "id": "src-britannica-afonso",
+        "title": "Afonso I, King of Kongo",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Afonso-I-king-of-Kongo",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "songhai-battle-of-tondibi",
+    "title": "Battle of Tondibi and Fall of the Songhai Empire",
+    "description": "A Moroccan Saadi expeditionary force equipped with arquebuses defeated the Songhai army at Tondibi near Gao, fracturing centralized imperial authority along the Niger Bend.",
+    "startYear": 1591,
+    "dateDisplay": "1591 CE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "west-africa",
+    "location": {
+      "name": "Tondibi, near Gao",
+      "modernCountry": "Mali",
+      "region": "west-africa",
+      "latitude": 16.45,
+      "longitude": -0.25
+    },
+    "latitude": 16.45,
+    "longitude": -0.25,
+    "significance": "Ended the succession of great medieval West African Sahelian empires (Ghana, Mali, Songhai) and reshaped trans-Saharan trade.",
+    "sources": [
+      {
+        "id": "src-unesco-gha-v5",
+        "title": "General History of Africa, Vol. V: Africa from the Sixteenth to the Eighteenth Century",
+        "authorOrInstitution": "UNESCO",
+        "year": 1992,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184296",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kongo-battle-of-mbwila",
+    "title": "Battle of Mbwila",
+    "description": "Portuguese colonial forces from Luanda and African allies defeated King António I of Kongo at Mbwila, killing the monarch and plunging the Kingdom of Kongo into prolonged succession conflicts.",
+    "startYear": 1665,
+    "dateDisplay": "29 October 1665 CE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "central-africa",
+    "location": {
+      "name": "Mbwila (Uíge Province)",
+      "modernCountry": "Angola",
+      "region": "central-africa",
+      "latitude": -7.5,
+      "longitude": 14.5
+    },
+    "latitude": -7.5,
+    "longitude": 14.5,
+    "significance": "Severely weakened Kongo's centralized monarchy and intensified regional instability.",
+    "sources": [
+      {
+        "id": "src-britannica-kongo",
+        "title": "Kingdom of Kongo",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Kongo-historical-kingdom-Africa",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "swahili-fort-jesus-1698",
+    "title": "Capture of Fort Jesus and End of Portuguese Rule in Northern Swahili Coast",
+    "description": "After a 33-month siege by Omani and Swahili allied forces, Fort Jesus in Mombasa fell, ending Portuguese hegemony along the East African coast north of Mozambique.",
+    "startYear": 1698,
+    "dateDisplay": "1698 CE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "east-africa",
+    "location": {
+      "name": "Fort Jesus, Mombasa",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -4.0628,
+      "longitude": 39.6796
+    },
+    "latitude": -4.0628,
+    "longitude": 39.6796,
+    "significance": "Reoriented the northern Swahili coast toward Omani and Indian Ocean commercial networks centered later in Zanzibar.",
+    "sources": [
+      {
+        "id": "src-unesco-fort-jesus-1698",
+        "title": "Fort Jesus, Mombasa — Historical Overview",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1295/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "colonial-berlin-conference",
+    "title": "Berlin Conference and European Partition of Africa",
+    "description": "Representatives of fourteen European powers and the United States met in Berlin without African representation to codify rules for colonial claims and trade spheres across Africa, accelerating the Scramble for Africa.",
+    "startYear": 1884,
+    "endYear": 1885,
+    "dateDisplay": "1884–1885 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "pan-african",
+    "location": {
+      "name": "Continental Africa (Conference held in Berlin)",
+      "modernCountry": "Pan-African Impact",
+      "region": "pan-african",
+      "latitude": 0.0,
+      "longitude": 20.0
+    },
+    "latitude": 0.0,
+    "longitude": 20.0,
+    "significance": "Imposed arbitrary colonial boundaries across the continent that reshaped African political geography and triggered widespread resistance.",
+    "sources": [
+      {
+        "id": "src-britannica-berlin",
+        "title": "Berlin West Africa Conference",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Berlin-West-Africa-Conference",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "ethiopia-battle-of-adwa",
+    "title": "Battle of Adwa",
+    "description": "Ethiopian imperial forces mobilized by Emperor Menelik II and Empress Taytu Betul decisively defeated the invading Italian army at Adwa, preserving Ethiopian sovereignty during the height of European colonial partition.",
+    "startYear": 1896,
+    "dateDisplay": "1 March 1896 CE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "northeast-africa",
+    "location": {
+      "name": "Adwa, Tigray Region",
+      "modernCountry": "Ethiopia",
+      "region": "northeast-africa",
+      "latitude": 14.1667,
+      "longitude": 38.9
+    },
+    "latitude": 14.1667,
+    "longitude": 38.9,
+    "significance": "Secured international recognition of Ethiopian independence and became an enduring symbol of African anti-colonial resistance and Pan-Africanism.",
+    "sources": [
+      {
+        "id": "src-britannica-adwa",
+        "title": "Battle of Adwa",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Adwa",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "colonial-maji-maji-rebellion",
+    "title": "Maji Maji Rebellion in German East Africa",
+    "description": "A broad coalition of southern Tanzanian communities rose against German colonial forced cotton cultivation and taxation. Although brutally suppressed, the uprising forced colonial administrative reforms.",
+    "startYear": 1905,
+    "endYear": 1907,
+    "dateDisplay": "1905–1907 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "location": {
+      "name": "Southern German East Africa",
+      "modernCountry": "Tanzania",
+      "region": "east-africa",
+      "latitude": -10.6833,
+      "longitude": 35.65
+    },
+    "latitude": -10.6833,
+    "longitude": 35.65,
+    "significance": "Demonstrated multi-ethnic solidarity against colonial extraction and later inspired Tanzanian nationalist memory.",
+    "sources": [
+      {
+        "id": "src-britannica-majimaji",
+        "title": "Maji Maji Uprising",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Maji-Maji-Uprising",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "colonial-anc-founding-1912",
+    "title": "Founding of the South African Native National Congress (ANC)",
+    "description": "African leaders, intellectuals, and traditional representatives convened in Bloemfontein to form the South African Native National Congress (renamed the African National Congress in 1923) to campaign for political rights and oppose discriminatory land laws.",
+    "startYear": 1912,
+    "dateDisplay": "8 January 1912 CE",
+    "datePrecision": "exact",
+    "category": "social",
+    "region": "southern-africa",
+    "location": {
+      "name": "Bloemfontein",
+      "modernCountry": "South Africa",
+      "region": "southern-africa",
+      "latitude": -29.0852,
+      "longitude": 26.1596
+    },
+    "latitude": -29.0852,
+    "longitude": 26.1596,
+    "significance": "Established Africa's oldest liberation movement, central to the decades-long struggle against racial segregation and apartheid.",
+    "sources": [
+      {
+        "id": "src-britannica-anc",
+        "title": "African National Congress",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/African-National-Congress",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "colonial-womens-war-1929",
+    "title": "Women's War (Ogu Umunwanyi) in Southeastern Nigeria",
+    "description": "Tens of thousands of Igbo, Ibibio, and neighboring women organized mass protests across southeastern Nigeria against British colonial taxation rumors and the unaccountable warrant chief system.",
+    "startYear": 1929,
+    "dateDisplay": "November–December 1929 CE",
+    "datePrecision": "exact",
+    "category": "social",
+    "region": "west-africa",
+    "location": {
+      "name": "Aba, Owerri & Calabar Provinces",
+      "modernCountry": "Nigeria",
+      "region": "west-africa",
+      "latitude": 5.1066,
+      "longitude": 7.3667
+    },
+    "latitude": 5.1066,
+    "longitude": 7.3667,
+    "significance": "Forced the British administration to abolish the warrant chief system and stands as a landmark of women-led anti-colonial mobilization.",
+    "sources": [
+      {
+        "id": "src-oxford-womens-war",
+        "title": "The Women's War of 1929",
+        "authorOrInstitution": "Oxford Research Encyclopedia of African History",
+        "url": "https://oxfordre.com/africanhistory",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "colonial-fifth-pan-african-congress",
+    "title": "Fifth Pan-African Congress in Manchester",
+    "description": "African and diaspora leaders—including Kwame Nkrumah, Jomo Kenyatta, George Padmore, and W. E. B. Du Bois—met in Manchester to demand immediate decolonization and African self-determination.",
+    "startYear": 1945,
+    "dateDisplay": "October 1945 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "pan-african",
+    "location": {
+      "name": "Pan-African Movement (Convened in Manchester)",
+      "modernCountry": "Pan-African",
+      "region": "pan-african",
+      "latitude": 5.6037,
+      "longitude": -0.187
+    },
+    "latitude": 5.6037,
+    "longitude": -0.187,
+    "significance": "Transformed Pan-Africanism into a coordinated mass anti-colonial movement led by future heads of independent African states.",
+    "sources": [
+      {
+        "id": "src-unesco-gha-v8",
+        "title": "General History of Africa, Vol. VIII: Africa since 1935",
+        "authorOrInstitution": "UNESCO",
+        "year": 1993,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184304",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "independence-ghana-1957",
+    "title": "Independence of Ghana",
+    "description": "Led by Kwame Nkrumah and the Convention People's Party, the Gold Coast achieved independence from British colonial rule as the Republic of Ghana, adopting the name of the historic West African empire.",
+    "startYear": 1957,
+    "dateDisplay": "6 March 1957 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "west-africa",
+    "location": {
+      "name": "Accra",
+      "modernCountry": "Ghana",
+      "region": "west-africa",
+      "latitude": 5.6037,
+      "longitude": -0.187
+    },
+    "latitude": 5.6037,
+    "longitude": -0.187,
+    "significance": "As the first sub-Saharan African colony to win independence, Ghana catalyzed decolonization movements across the continent.",
+    "sources": [
+      {
+        "id": "src-britannica-ghana-ind",
+        "title": "Ghana: Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Ghana/Independence",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "independence-year-of-africa-1960",
+    "title": "The Year of Africa — Seventeen Nations Gain Independence",
+    "description": "Seventeen African territories—including Nigeria, the Democratic Republic of the Congo, Senegal, Mali, Cameroon, Somalia, and Madagascar—attained formal independence from European colonial rule within a single calendar year.",
+    "startYear": 1960,
+    "dateDisplay": "1960 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "pan-african",
+    "location": {
+      "name": "West, Central & East Africa",
+      "modernCountry": "17 African States",
+      "region": "pan-african",
+      "latitude": 6.5244,
+      "longitude": 3.3792
+    },
+    "latitude": 6.5244,
+    "longitude": 3.3792,
+    "significance": "Marked the decisive tipping point of African decolonization and transformed the membership of the United Nations.",
+    "sources": [
+      {
+        "id": "src-un-decolonization",
+        "title": "1960: The Year of Africa",
+        "authorOrInstitution": "United Nations",
+        "url": "https://www.un.org/en/global-issues/decolonization",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "independence-algeria-1962",
+    "title": "Independence of Algeria and the Évian Accords",
+    "description": "Following an eight-year war of liberation led by the Front de Libération Nationale (FLN), the Évian Accords and a national referendum ended 132 years of French colonial rule in Algeria.",
+    "startYear": 1962,
+    "dateDisplay": "5 July 1962 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "north-africa",
+    "location": {
+      "name": "Algiers",
+      "modernCountry": "Algeria",
+      "region": "north-africa",
+      "latitude": 36.7538,
+      "longitude": 3.0588
+    },
+    "latitude": 36.7538,
+    "longitude": 3.0588,
+    "significance": "One of the defining anti-colonial liberation struggles of the twentieth century, influencing liberation movements across Africa.",
+    "sources": [
+      {
+        "id": "src-britannica-algeria-war",
+        "title": "Algerian War of Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Algerian-War",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "post-oau-founding-1963",
+    "title": "Founding of the Organization of African Unity (OAU)",
+    "description": "Thirty-two newly independent African states signed the OAU Charter in Addis Ababa to promote continental solidarity, coordinate economic development, and support the eradication of remaining colonial and apartheid regimes.",
+    "startYear": 1963,
+    "dateDisplay": "25 May 1963 CE",
+    "datePrecision": "exact",
+    "category": "diplomatic",
+    "region": "pan-african",
+    "location": {
+      "name": "Addis Ababa",
+      "modernCountry": "Ethiopia",
+      "region": "pan-african",
+      "latitude": 9.032,
+      "longitude": 38.7469
+    },
+    "latitude": 9.032,
+    "longitude": 38.7469,
+    "significance": "Created the first continental intergovernmental institution of independent African states; commemorated annually as Africa Day.",
+    "sources": [
+      {
+        "id": "src-au-oau",
+        "title": "About the African Union & History of the OAU",
+        "authorOrInstitution": "African Union",
+        "url": "https://au.int/en/overview",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "independence-kenya-1963",
+    "title": "Independence of Kenya",
+    "description": "Following the Mau Mau anti-colonial uprising and constitutional negotiations at Lancaster House, Kenya achieved independence from Britain with Jomo Kenyatta as its first Prime Minister and later President.",
+    "startYear": 1963,
+    "dateDisplay": "12 December 1963 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "location": {
+      "name": "Nairobi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.2921,
+      "longitude": 36.8219
+    },
+    "latitude": -1.2921,
+    "longitude": 36.8219,
+    "significance": "Completed the primary wave of East African decolonization alongside Tanganyika and Uganda.",
+    "sources": [
+      {
+        "id": "src-britannica-kenya-ind",
+        "title": "Kenya: Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Kenya/Independence",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "independence-lusophone-1975",
+    "title": "Independence of Mozambique and Angola",
+    "description": "Following prolonged liberation wars led by FRELIMO, MPLA, FNLA, and UNITA and the 1974 Carnation Revolution in Lisbon, Mozambique (June) and Angola (November) ended Portuguese colonial rule.",
+    "startYear": 1975,
+    "dateDisplay": "1975 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "southern-africa",
+    "location": {
+      "name": "Maputo & Luanda",
+      "modernCountry": "Mozambique / Angola",
+      "region": "southern-africa",
+      "latitude": -25.9692,
+      "longitude": 32.5732
+    },
+    "latitude": -25.9692,
+    "longitude": 32.5732,
+    "significance": "Dismantled the last major European colonial empire in Africa and shifted the strategic balance in Southern Africa against apartheid.",
+    "sources": [
+      {
+        "id": "src-britannica-mozambique",
+        "title": "Mozambique: Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Mozambique/Independence",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "post-end-of-apartheid-1994",
+    "title": "End of Apartheid and First Democratic Elections in South Africa",
+    "description": "South Africa held its first non-racial democratic general election following decades of internal resistance and international sanctions, electing Nelson Mandela as President and dismantling institutionalized apartheid.",
+    "startYear": 1994,
+    "dateDisplay": "27 April 1994 CE",
+    "datePrecision": "exact",
+    "category": "social",
+    "region": "southern-africa",
+    "location": {
+      "name": "Pretoria & Johannesburg",
+      "modernCountry": "South Africa",
+      "region": "southern-africa",
+      "latitude": -25.7479,
+      "longitude": 28.2293
+    },
+    "latitude": -25.7479,
+    "longitude": 28.2293,
+    "significance": "Completed the formal liberation of the African continent from white-minority colonial and apartheid rule.",
+    "sources": [
+      {
+        "id": "src-un-apartheid",
+        "title": "The United Nations and the Struggle Against Apartheid",
+        "authorOrInstitution": "United Nations",
+        "url": "https://www.un.org/en/events/mandeladay/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "post-african-union-2002",
+    "title": "Launch of the African Union (AU)",
+    "description": "Successor to the Organization of African Unity, the African Union was officially launched in Durban with an expanded mandate for continental economic integration, peace and security architecture, and democratic governance.",
+    "startYear": 2002,
+    "dateDisplay": "9 July 2002 CE",
+    "datePrecision": "exact",
+    "category": "diplomatic",
+    "region": "pan-african",
+    "location": {
+      "name": "Durban (Launched) / Addis Ababa (HQ)",
+      "modernCountry": "South Africa / Ethiopia",
+      "region": "pan-african",
+      "latitude": -29.8587,
+      "longitude": 31.0218
+    },
+    "latitude": -29.8587,
+    "longitude": 31.0218,
+    "significance": "Modernized Pan-African institutional governance across all 55 member states.",
+    "sources": [
+      {
+        "id": "src-au-launch",
+        "title": "Constitutive Act and Launch of the African Union",
+        "authorOrInstitution": "African Union",
+        "url": "https://au.int/en/overview",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "post-afcfta-launch-2019",
+    "title": "Entry into Force and Trading Launch of the AfCFTA",
+    "description": "The African Continental Free Trade Area (AfCFTA) entered into force in May 2019 and commenced formal trading in January 2021, creating the world's largest free trade area by number of participating countries.",
+    "startYear": 2019,
+    "endYear": 2021,
+    "dateDisplay": "2019–2021 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "pan-african",
+    "location": {
+      "name": "Accra (Secretariat) & Continental Africa",
+      "modernCountry": "Ghana / Pan-African",
+      "region": "pan-african",
+      "latitude": 5.6037,
+      "longitude": -0.187
+    },
+    "latitude": 5.6037,
+    "longitude": -0.187,
+    "significance": "Represents the flagship economic integration initiative of the African Union's Agenda 2063.",
+    "sources": [
+      {
+        "id": "src-afcfta-au",
+        "title": "African Continental Free Trade Area (AfCFTA)",
+        "authorOrInstitution": "African Union / AfCFTA Secretariat",
+        "url": "https://au-afcfta.org/",
+        "type": "institution"
+      }
+    ]
+  }
+]

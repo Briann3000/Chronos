@@ -1,0 +1,454 @@
+[
+  {
+    "id": "rel-ke-lomekwi-koobi-fora",
+    "sourceEventId": "kenya-lomekwi-stone-tools",
+    "targetEventId": "kenya-koobi-fora-hominins",
+    "type": "influenced",
+    "description": "Both assemblages occur within the Turkana Basin paleoanthropological sequence, tracing the long evolution from Lomekwian flaking to Oldowan toolkits.",
+    "sources": [
+      {
+        "id": "src-rel-ke-turkana",
+        "title": "Lake Turkana National Parks (Koobi Fora & West Turkana)",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-koobi-turkana-boy",
+    "sourceEventId": "kenya-koobi-fora-hominins",
+    "targetEventId": "kenya-turkana-boy-nariokotome",
+    "type": "cultural_exchange",
+    "description": "East and West Turkana fossil horizons preserve contemporaneous Homo erectus populations across the Plio-Pleistocene Lake Turkana basin.",
+    "sources": [
+      {
+        "id": "src-rel-ke-smithsonian",
+        "title": "KNM-WT 15000 (Turkana Boy)",
+        "authorOrInstitution": "Smithsonian National Museum of Natural History",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-pastoral-sirikwa",
+    "sourceEventId": "kenya-pastoral-neolithic-rift",
+    "targetEventId": "kenya-sirikwa-hollows",
+    "type": "influenced",
+    "description": "Early Rift Valley pastoral economies established long-term highland herding traditions later refined in Sirikwa stockaded settlements.",
+    "sources": [
+      {
+        "id": "src-rel-ke-nmk",
+        "title": "Hyrax Hill Prehistoric Site",
+        "authorOrInstitution": "National Museums of Kenya",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-ironworking-thimlich",
+    "sourceEventId": "kenya-ironworking-bantu-expansion",
+    "targetEventId": "kenya-thimlich-ohinga",
+    "type": "influenced",
+    "description": "Early ironworking and settled agricultural communities around Lake Victoria created the demographic and technical basis for later stone-walled enclosures like Thimlich Ohinga.",
+    "sources": [
+      {
+        "id": "src-rel-ke-thimlich",
+        "title": "Thimlich Ohinga Archaeological Site",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-luo-thimlich",
+    "sourceEventId": "kenya-luo-winam-settlement",
+    "targetEventId": "kenya-thimlich-ohinga",
+    "type": "cultural_exchange",
+    "description": "Incoming Luo-speaking clans occupied, adapted, and maintained earlier dry-stone enclosures in the Lake Victoria basin.",
+    "sources": [
+      {
+        "id": "src-rel-ke-thimlich-luo",
+        "title": "Thimlich Ohinga Archaeological Site",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-lamu-gedi-trade",
+    "sourceEventId": "kenya-lamu-old-town",
+    "targetEventId": "kenya-gedi-ruins-florescence",
+    "type": "trade_connection",
+    "description": "Lamu, Malindi, and Gedi operated within the same interconnected Swahili Indian Ocean coastal maritime network.",
+    "sources": [
+      {
+        "id": "src-rel-ke-gedi-lamu",
+        "title": "The Historic Town and Archaeological Site of Gedi",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-gedi-malindi-zhenghe",
+    "sourceEventId": "kenya-gedi-ruins-florescence",
+    "targetEventId": "kenya-zheng-he-malindi",
+    "type": "trade_connection",
+    "description": "Ming Chinese ceramics excavated at Gedi attest to the same East Africa–Indian Ocean exchange system that brought Zheng He's fleet to nearby Malindi.",
+    "sources": [
+      {
+        "id": "src-rel-ke-gedi-ming",
+        "title": "The Historic Town and Archaeological Site of Gedi",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-portuguese-fort-jesus-build",
+    "sourceEventId": "swahili-portuguese-disruption",
+    "targetEventId": "kenya-fort-jesus-construction",
+    "type": "influenced",
+    "description": "Following earlier naval raids and Ottoman challenges along the Swahili coast, Portugal fortified Mombasa permanently by constructing Fort Jesus in 1593–1596.",
+    "sources": [
+      {
+        "id": "src-rel-ke-fj-build",
+        "title": "Fort Jesus, Mombasa",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-fort-jesus-build-capture",
+    "sourceEventId": "kenya-fort-jesus-construction",
+    "targetEventId": "swahili-fort-jesus-1698",
+    "type": "conflict",
+    "description": "Constructed to enforce Portuguese control, Fort Jesus became the site of the decisive 33-month siege that ended Portuguese rule in Mombasa in 1698.",
+    "sources": [
+      {
+        "id": "src-rel-ke-fj-1698",
+        "title": "Fort Jesus, Mombasa",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-1698-mazrui",
+    "sourceEventId": "swahili-fort-jesus-1698",
+    "targetEventId": "kenya-mazrui-mombasa",
+    "type": "institutional_successor",
+    "description": "Following the expulsion of the Portuguese in 1698, Omani-appointed Mazrui governors consolidated autonomous authority over Mombasa.",
+    "sources": [
+      {
+        "id": "src-rel-ke-mazrui",
+        "title": "Mombasa — Historical Overview",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-mazrui-omani",
+    "sourceEventId": "kenya-mazrui-mombasa",
+    "targetEventId": "kenya-omani-coastal-consolidation",
+    "type": "conflict",
+    "description": "Sultan Seyyid Said deposed the autonomous Mazrui governors in 1837 to unify coastal administration under the Omani Sultanate of Zanzibar.",
+    "sources": [
+      {
+        "id": "src-rel-ke-seyyid",
+        "title": "Sa'id ibn Sultan & Omani East Africa",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-kamba-caravans",
+    "sourceEventId": "kenya-kamba-long-distance-trade",
+    "targetEventId": "kenya-caravan-routes-19thc",
+    "type": "trade_connection",
+    "description": "Kamba ivory merchants pioneered the inland corridors through Ukambani that expanded into 19th-century coastal–interior caravan routes.",
+    "sources": [
+      {
+        "id": "src-rel-ke-caravans",
+        "title": "General History of Africa, Vol. VI",
+        "authorOrInstitution": "UNESCO",
+        "year": 1989,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-wanga-mumia",
+    "sourceEventId": "kenya-wanga-kingdom-formation",
+    "targetEventId": "kenya-nabongo-mumia-reign",
+    "type": "institutional_successor",
+    "description": "Nabongo Mumia inherited the hereditary Wanga kingship, transforming Mumias into a key 19th-century diplomatic and caravan hub.",
+    "sources": [
+      {
+        "id": "src-rel-ke-mumia",
+        "title": "Mumia, Nabongo of Wanga",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-maasai-iloikop",
+    "sourceEventId": "kenya-maasai-rift-expansion",
+    "targetEventId": "kenya-iloikop-wars",
+    "type": "conflict",
+    "description": "Competition over Rift Valley pastures among expanding Maasai sections erupted into the 19th-century Iloikop wars.",
+    "sources": [
+      {
+        "id": "src-rel-ke-maasai-wars",
+        "title": "Being Maasai: Ethnicity and Identity in East Africa",
+        "authorOrInstitution": "Spear & Waller / Oxford",
+        "year": 1993,
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-berlin-anglo-german",
+    "sourceEventId": "colonial-berlin-conference",
+    "targetEventId": "kenya-anglo-german-agreements",
+    "type": "influenced",
+    "description": "Following the Berlin Conference rules for colonial spheres, Britain and Germany negotiated the 1886 and 1890 East African partition treaties.",
+    "sources": [
+      {
+        "id": "src-rel-ke-heligoland",
+        "title": "Anglo-German Agreements of 1886 and 1890",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-ibeac-protectorate",
+    "sourceEventId": "kenya-ibeac-charter-1888",
+    "targetEventId": "kenya-british-protectorate-1895",
+    "type": "institutional_successor",
+    "description": "When the Imperial British East Africa Company became insolvent in 1895, the British Crown directly assumed territorial administration as the East Africa Protectorate.",
+    "sources": [
+      {
+        "id": "src-rel-ke-protectorate",
+        "title": "Kenya: The Colonial Period",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-protectorate-railway",
+    "sourceEventId": "kenya-british-protectorate-1895",
+    "targetEventId": "kenya-uganda-railway-nairobi",
+    "type": "influenced",
+    "description": "Direct Crown administration enabled imperial financing and construction of the Uganda Railway from Mombasa to Lake Victoria.",
+    "sources": [
+      {
+        "id": "src-rel-ke-railway",
+        "title": "Uganda Railway",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-railway-nandi-resistance",
+    "sourceEventId": "kenya-uganda-railway-nairobi",
+    "targetEventId": "kenya-nandi-resistance-koitalel",
+    "type": "resistance_to",
+    "description": "British colonial expeditions and construction of the Uganda Railway through Nandi territory provoked a decade of organized Nandi armed resistance.",
+    "sources": [
+      {
+        "id": "src-rel-ke-nandi",
+        "title": "Koitalel Samoei Mausoleum and Museum",
+        "authorOrInstitution": "National Museums of Kenya",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-railway-crown-lands",
+    "sourceEventId": "kenya-uganda-railway-nairobi",
+    "targetEventId": "kenya-crown-lands-white-highlands",
+    "type": "influenced",
+    "description": "Seeking freight revenue to offset Uganda Railway costs, colonial officials promoted European settler farming through the 1902 and 1915 Crown Lands Ordinances.",
+    "sources": [
+      {
+        "id": "src-rel-ke-crownlands",
+        "title": "Settler Colonialism and Land Alienation in Kenya",
+        "authorOrInstitution": "Oxford Research Encyclopedia of African History",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-crown-lands-thuku",
+    "sourceEventId": "kenya-crown-lands-white-highlands",
+    "targetEventId": "kenya-harry-thuku-eaa-1922",
+    "type": "resistance_to",
+    "description": "Land alienation, forced labor, kipande passes, and colonial taxation spurred Harry Thuku and the East African Association's 1921–1922 protests.",
+    "sources": [
+      {
+        "id": "src-rel-ke-thuku",
+        "title": "Harry Thuku",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-kau-maumau",
+    "sourceEventId": "kenya-kau-formation-1944",
+    "targetEventId": "kenya-mau-mau-emergency",
+    "type": "influenced",
+    "description": "Frustration with colonial refusal to address KAU's constitutional and land petitions fueled the militant Kenya Land and Freedom Army uprising.",
+    "sources": [
+      {
+        "id": "src-rel-ke-maumau",
+        "title": "Mau Mau Uprising",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-maumau-hola",
+    "sourceEventId": "kenya-mau-mau-emergency",
+    "targetEventId": "kenya-detention-hola-1959",
+    "type": "conflict",
+    "description": "Colonial counter-insurgency during the State of Emergency relied on mass detention camps and villagization, culminating in the 1959 Hola Camp killings.",
+    "sources": [
+      {
+        "id": "src-rel-ke-hola",
+        "title": "Kenya Emergency & Hola Camp Records",
+        "authorOrInstitution": "The National Archives (UK)",
+        "type": "archive"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-hola-lancaster",
+    "sourceEventId": "kenya-detention-hola-1959",
+    "targetEventId": "kenya-lancaster-house-1960",
+    "type": "influenced",
+    "description": "Political fallout in London after the Hola Camp scandal hastened the British decision to convene the 1960 Lancaster House constitutional conference.",
+    "sources": [
+      {
+        "id": "src-rel-ke-lancaster",
+        "title": "Kenya: The Road to Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-lancaster-independence",
+    "sourceEventId": "kenya-lancaster-house-1960",
+    "targetEventId": "independence-kenya-1963",
+    "type": "diplomatic",
+    "description": "Constitutional settlements reached across the three Lancaster House conferences established the terms for Kenya's independence on 12 December 1963.",
+    "sources": [
+      {
+        "id": "src-rel-ke-ind-1963",
+        "title": "Kenya: Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-ind-republic",
+    "sourceEventId": "independence-kenya-1963",
+    "targetEventId": "kenya-republic-1964",
+    "type": "institutional_successor",
+    "description": "One year after independence, Kenya transitioned from a parliamentary dominion to a sovereign republic on 12 December 1964.",
+    "sources": [
+      {
+        "id": "src-rel-ke-rep-1964",
+        "title": "Constitution of Kenya (Amendment) Act, 1964",
+        "authorOrInstitution": "Kenya Law",
+        "type": "archive"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-gbm-nobel",
+    "sourceEventId": "kenya-green-belt-movement-1977",
+    "targetEventId": "kenya-wangari-maathai-nobel-2004",
+    "type": "influenced",
+    "description": "Decades of environmental conservation and civic advocacy through the Green Belt Movement earned Wangari Maathai the 2004 Nobel Peace Prize.",
+    "sources": [
+      {
+        "id": "src-rel-ke-nobel",
+        "title": "The Nobel Peace Prize 2004",
+        "authorOrInstitution": "The Nobel Prize",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-1982-multiparty",
+    "sourceEventId": "kenya-attempted-coup-1982",
+    "targetEventId": "kenya-section-2a-multiparty-1991",
+    "type": "resistance_to",
+    "description": "Repression following the 1982 coup attempt galvanized the civic and political coalition that achieved the repeal of Section 2A in 1991.",
+    "sources": [
+      {
+        "id": "src-rel-ke-multiparty",
+        "title": "Kenya: The Moi Era",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-multiparty-2002",
+    "sourceEventId": "kenya-section-2a-multiparty-1991",
+    "targetEventId": "kenya-2002-transition-narc",
+    "type": "influenced",
+    "description": "A decade of multiparty competition after 1991 enabled opposition coalition-building and the landmark 2002 democratic transfer of power.",
+    "sources": [
+      {
+        "id": "src-rel-ke-2002",
+        "title": "Mwai Kibaki and the 2002 Kenyan Election",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-crisis-2010-const",
+    "sourceEventId": "kenya-post-election-crisis-2007",
+    "targetEventId": "kenya-constitution-2010",
+    "type": "influenced",
+    "description": "The Agenda Four reform mandate of the 2008 National Accord directly drove completion and promulgation of the 2010 Constitution.",
+    "sources": [
+      {
+        "id": "src-rel-ke-const2010",
+        "title": "The Constitution of Kenya, 2010",
+        "authorOrInstitution": "Kenya Law",
+        "type": "primary"
+      }
+    ]
+  },
+  {
+    "id": "rel-ke-2010-devolution",
+    "sourceEventId": "kenya-constitution-2010",
+    "targetEventId": "kenya-devolution-counties-2013",
+    "type": "institutional_successor",
+    "description": "Chapter Eleven of the 2010 Constitution established the 47 County Governments and Senate operationalized after the March 2013 elections.",
+    "sources": [
+      {
+        "id": "src-rel-ke-devolution",
+        "title": "The Constitution of Kenya, 2010 — Chapter 11",
+        "authorOrInstitution": "Kenya Law",
+        "type": "primary"
+      }
+    ]
+  }
+]

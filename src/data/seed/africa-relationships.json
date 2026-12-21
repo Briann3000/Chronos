@@ -1,0 +1,291 @@
+[
+  {
+    "id": "rel-kerma-kush-25th",
+    "sourceEventId": "nubia-kingdom-of-kerma",
+    "targetEventId": "kush-25th-dynasty-piye",
+    "type": "influenced",
+    "description": "Upper Nubian state traditions and Nile trade networks forged at Kerma provided the regional foundation for the later Kingdom of Kush at Napata.",
+    "sources": [
+      {
+        "id": "src-rel-unesco-v2",
+        "title": "General History of Africa, Vol. II: Ancient Civilizations of Africa",
+        "authorOrInstitution": "UNESCO",
+        "year": 1981,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-kush-napata-meroe",
+    "sourceEventId": "kush-25th-dynasty-piye",
+    "targetEventId": "kush-shift-to-meroe",
+    "type": "institutional_successor",
+    "description": "Following the end of Twenty-Fifth Dynasty rule in Egypt, the Kushite monarchy shifted its administrative center south from Napata to Meroë.",
+    "sources": [
+      {
+        "id": "src-rel-meroe-unesco",
+        "title": "Archaeological Sites of the Island of Meroe",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-meroe-script",
+    "sourceEventId": "kush-shift-to-meroe",
+    "targetEventId": "kush-meroitic-script-ironworking",
+    "type": "cultural_exchange",
+    "description": "The establishment of the royal capital at Meroë fostered the emergence of the indigenous Meroitic writing system and large-scale iron production.",
+    "sources": [
+      {
+        "id": "src-rel-meroe-script",
+        "title": "General History of Africa, Vol. II",
+        "authorOrInstitution": "UNESCO",
+        "year": 1981,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-carthage-punic-wars",
+    "sourceEventId": "carthage-hannibal-second-punic-war",
+    "targetEventId": "carthage-destruction-146bce",
+    "type": "conflict",
+    "description": "The strategic rivalry of the Second Punic War left Carthage politically constrained and set the stage for Rome's final destruction of the city in 146 BCE.",
+    "sources": [
+      {
+        "id": "src-rel-britannica-punic",
+        "title": "Punic Wars",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-aksum-trade-coinage",
+    "sourceEventId": "aksum-emergence-red-sea-trade",
+    "targetEventId": "aksum-gold-coinage-endubis",
+    "type": "trade_connection",
+    "description": "Expanding Red Sea maritime commerce through Adulis motivated Aksumite kings to mint gold coinage compatible with Roman Mediterranean trade.",
+    "sources": [
+      {
+        "id": "src-rel-met-aksum",
+        "title": "The Kingdom of Aksum",
+        "authorOrInstitution": "The Metropolitan Museum of Art",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-aksum-ezana-lalibela",
+    "sourceEventId": "aksum-ezana-christianity",
+    "targetEventId": "ethiopia-lalibela-churches",
+    "type": "cultural_exchange",
+    "description": "The Christian tradition adopted under King Ezana shaped centuries of Ethiopian highland liturgy, monasticism, and architectural patronage culminating at Lalibela.",
+    "sources": [
+      {
+        "id": "src-rel-lalibela",
+        "title": "Rock-Hewn Churches, Lalibela",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-gz-kilwa-trade",
+    "sourceEventId": "great-zimbabwe-gold-trade-peak",
+    "targetEventId": "swahili-kilwa-kisiwani-rise",
+    "type": "trade_connection",
+    "description": "Gold mined in the Zimbabwe plateau moved through Sofala to Kilwa Kisiwani, powering the commercial prosperity of both inland and coastal polities.",
+    "sources": [
+      {
+        "id": "src-rel-unesco-kilwa-gz",
+        "title": "Ruins of Kilwa Kisiwani and Great Zimbabwe",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-mali-kirina-musa",
+    "sourceEventId": "mali-battle-of-kirina",
+    "targetEventId": "mali-mansa-musa-pilgrimage",
+    "type": "institutional_successor",
+    "description": "The territorial consolidation achieved by Sundiata Keita enabled the imperial wealth and diplomatic reach showcased during Mansa Musa's 1324–1325 pilgrimage.",
+    "sources": [
+      {
+        "id": "src-rel-unesco-v4",
+        "title": "General History of Africa, Vol. IV",
+        "authorOrInstitution": "UNESCO",
+        "year": 1984,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-musa-timbuktu",
+    "sourceEventId": "mali-mansa-musa-pilgrimage",
+    "targetEventId": "mali-timbuktu-sankore-scholarship",
+    "type": "cultural_exchange",
+    "description": "Following his hajj, Mansa Musa commissioned scholars and architects in Timbuktu, accelerating its rise as a major center of West African learning.",
+    "sources": [
+      {
+        "id": "src-rel-timbuktu",
+        "title": "Timbuktu World Heritage Site",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-songhai-sunni-askia",
+    "sourceEventId": "songhai-sunni-ali-timbuktu",
+    "targetEventId": "songhai-askia-muhammad-reforms",
+    "type": "institutional_successor",
+    "description": "Askia Muhammad I institutionalized and expanded the imperial territories conquered by Sunni Ali across the Niger Bend.",
+    "sources": [
+      {
+        "id": "src-rel-songhai",
+        "title": "Songhai Empire",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-kongo-contact-afonso",
+    "sourceEventId": "kongo-portugal-diplomatic-contact",
+    "targetEventId": "kongo-afonso-letters-1526",
+    "type": "diplomatic",
+    "description": "Early diplomatic relations initiated in 1483 evolved into direct royal correspondence under King Afonso I seeking to regulate trade and protect Kongolese sovereignty.",
+    "sources": [
+      {
+        "id": "src-rel-kongo-afonso",
+        "title": "Afonso I, King of Kongo",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-swahili-portuguese-fort-jesus",
+    "sourceEventId": "swahili-portuguese-disruption",
+    "targetEventId": "swahili-fort-jesus-1698",
+    "type": "conflict",
+    "description": "Nearly two centuries of Portuguese maritime dominance along the northern Swahili coast ended with the Omani-Swahili capture of Fort Jesus in 1698.",
+    "sources": [
+      {
+        "id": "src-rel-fort-jesus",
+        "title": "Fort Jesus, Mombasa",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-berlin-adwa",
+    "sourceEventId": "colonial-berlin-conference",
+    "targetEventId": "ethiopia-battle-of-adwa",
+    "type": "resistance_to",
+    "description": "Ethiopia's victory at Adwa directly defeated Italy's post-Berlin Conference attempt to impose a colonial protectorate over the Ethiopian Empire.",
+    "sources": [
+      {
+        "id": "src-rel-adwa",
+        "title": "Battle of Adwa",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-berlin-majimaji",
+    "sourceEventId": "colonial-berlin-conference",
+    "targetEventId": "colonial-maji-maji-rebellion",
+    "type": "resistance_to",
+    "description": "German colonial rule in East Africa, formalized after the Berlin Conference, provoked the widespread Maji Maji anti-colonial uprising.",
+    "sources": [
+      {
+        "id": "src-rel-majimaji",
+        "title": "Maji Maji Uprising",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-panafrican-ghana",
+    "sourceEventId": "colonial-fifth-pan-african-congress",
+    "targetEventId": "independence-ghana-1957",
+    "type": "influenced",
+    "description": "Strategies forged at the 1945 Manchester Pan-African Congress directly informed Kwame Nkrumah's mass-party campaign for Ghanaian independence.",
+    "sources": [
+      {
+        "id": "src-rel-unesco-v8",
+        "title": "General History of Africa, Vol. VIII",
+        "authorOrInstitution": "UNESCO",
+        "year": 1993,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-ghana-year-of-africa",
+    "sourceEventId": "independence-ghana-1957",
+    "targetEventId": "independence-year-of-africa-1960",
+    "type": "influenced",
+    "description": "Ghana's 1957 independence and hosting of the 1958 All-African Peoples' Conference accelerated nationalist momentum leading into the 1960 Year of Africa.",
+    "sources": [
+      {
+        "id": "src-rel-un-1960",
+        "title": "1960: The Year of Africa",
+        "authorOrInstitution": "United Nations",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-anc-end-apartheid",
+    "sourceEventId": "colonial-anc-founding-1912",
+    "targetEventId": "post-end-of-apartheid-1994",
+    "type": "influenced",
+    "description": "Over eight decades of civic organizing, diplomacy, and resistance led by the ANC and allied movements culminated in South Africa's 1994 democratic transition.",
+    "sources": [
+      {
+        "id": "src-rel-anc",
+        "title": "African National Congress",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "rel-oau-au",
+    "sourceEventId": "post-oau-founding-1963",
+    "targetEventId": "post-african-union-2002",
+    "type": "institutional_successor",
+    "description": "The African Union formally succeeded the Organization of African Unity in 2002 with expanded economic and security institutions.",
+    "sources": [
+      {
+        "id": "src-rel-au",
+        "title": "About the African Union",
+        "authorOrInstitution": "African Union",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "rel-au-afcfta",
+    "sourceEventId": "post-african-union-2002",
+    "targetEventId": "post-afcfta-launch-2019",
+    "type": "influenced",
+    "description": "Under the African Union's Agenda 2063 framework, member states negotiated and launched the African Continental Free Trade Area.",
+    "sources": [
+      {
+        "id": "src-rel-afcfta",
+        "title": "African Continental Free Trade Area (AfCFTA)",
+        "authorOrInstitution": "African Union",
+        "type": "institution"
+      }
+    ]
+  }
+]

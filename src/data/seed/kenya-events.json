@@ -1,0 +1,1659 @@
+[
+  {
+    "id": "kenya-lomekwi-stone-tools",
+    "title": "Lomekwi 3 Early Stone Tool Assemblage",
+    "description": "Excavations west of Lake Turkana uncovered deliberately flaked stone cores and flakes dated to approximately 3.3 million years ago—predating the Oldowan industry by roughly 700,000 years and reshaping understanding of early hominin tool use.",
+    "startYear": -3300000,
+    "dateDisplay": "c. 3.3 Ma",
+    "datePrecision": "approximate",
+    "category": "scientific",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Lomekwi, West Turkana",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 3.896,
+      "longitude": 35.853
+    },
+    "latitude": 3.896,
+    "longitude": 35.853,
+    "entities": ["West Turkana Archaeological Project", "Early Hominins"],
+    "evidenceNotes": "Dated through volcanic tuff magnetostratigraphy and argon-argon radiometric analysis; attribution to a specific hominin species remains actively researched.",
+    "significance": "Represents the oldest known evidence of intentional stone tool manufacture in the archaeological record.",
+    "sources": [
+      {
+        "id": "src-ke-lomekwi-nature",
+        "title": "3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya",
+        "authorOrInstitution": "Nature / Harmand et al. (Turkana Basin Research)",
+        "year": 2015,
+        "url": "https://www.nature.com/articles/nature14464",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-koobi-fora-hominins",
+    "title": "Koobi Fora Hominin Fossil and Oldowan Horizons",
+    "description": "Sedimentary deposits along the northeastern shore of Lake Turkana at Koobi Fora preserve one of the richest Plio-Pleistocene sequences of hominin fossils (including Paranthropus boisei, Homo habilis, and Homo erectus) alongside early stone tools.",
+    "startYear": -2000000,
+    "endYear": -1400000,
+    "dateDisplay": "c. 2.0–1.4 Ma",
+    "datePrecision": "range",
+    "category": "scientific",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Koobi Fora, East Turkana (Sibiloi)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 3.948,
+      "longitude": 36.185
+    },
+    "latitude": 3.948,
+    "longitude": 36.185,
+    "entities": ["National Museums of Kenya", "Koobi Fora Research Project"],
+    "evidenceNotes": "Chronology rests on radiometric dating of KBS and Okote volcanic tuffs across multiple excavation localities; modern Kenyan national borders did not exist in the Pleistocene.",
+    "significance": "Demonstrated the coexistence of multiple early hominin lineages in the East African Rift Valley.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-turkana",
+        "title": "Lake Turkana National Parks (Koobi Fora)",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/801/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-turkana-boy-nariokotome",
+    "title": "Nariokotome Hominin ('Turkana Boy') Horizon",
+    "description": "The nearly complete skeleton of a juvenile Homo erectus (KNM-WT 15000), discovered at Nariokotome on the western shore of Lake Turkana in 1984 by Kamoya Kimeu's team, dates to approximately 1.5–1.6 million years ago.",
+    "startYear": -1530000,
+    "dateDisplay": "c. 1.53 Ma",
+    "datePrecision": "approximate",
+    "category": "scientific",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nariokotome, West Turkana",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 4.129,
+      "longitude": 35.862
+    },
+    "latitude": 4.129,
+    "longitude": 35.862,
+    "entities": ["Kamoya Kimeu", "National Museums of Kenya", "Homo erectus"],
+    "evidenceNotes": "Estimated age of the fossil stratum is approximately 1.5–1.6 Ma based on tuff correlation; skeletal maturation age at death is debated between roughly 8 and 12 years.",
+    "significance": "Provides the most complete anatomical benchmark for early human body proportions and terrestrial locomotion.",
+    "sources": [
+      {
+        "id": "src-ke-smithsonian-knmwt15000",
+        "title": "KNM-WT 15000 (Turkana Boy)",
+        "authorOrInstitution": "Smithsonian National Museum of Natural History",
+        "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-15000",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-olorgesailie-basin",
+    "title": "Olorgesailie Acheulean and Middle Stone Age Basin",
+    "description": "Located in the southern Kenya Rift Valley, the Olorgesailie basin preserves over a million years of hominin behavioral evolution, documenting abundant Acheulean handaxes and an early transition to Middle Stone Age obsidian transport and pigment use around 320,000 years ago.",
+    "startYear": -1200000,
+    "endYear": -50000,
+    "dateDisplay": "c. 1.2 Ma–50,000 BCE",
+    "datePrecision": "range",
+    "category": "scientific",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Olorgesailie, Southern Rift Valley",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.577,
+      "longitude": 36.447
+    },
+    "latitude": -1.577,
+    "longitude": 36.447,
+    "entities": ["National Museums of Kenya", "Smithsonian Institution"],
+    "evidenceNotes": "Stratigraphic gaps exist between ~500 ka and ~320 ka; dating derives from argon-argon measurements on volcanic sediments.",
+    "significance": "Documents long-distance obsidian exchange networks and cognitive/technological shifts associated with early Homo sapiens.",
+    "sources": [
+      {
+        "id": "src-ke-smithsonian-olorgesailie",
+        "title": "Olorgesailie Drilling Project & Prehistoric Site",
+        "authorOrInstitution": "Smithsonian Human Origins Program / National Museums of Kenya",
+        "url": "https://humanorigins.si.edu/research/east-african-research-projects/olorgesailie-kenya",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-panga-ya-saidi-burial",
+    "title": "Panga ya Saidi Earliest Known African Human Burial",
+    "description": "Excavations in the limestone cave of Panga ya Saidi in coastal Kilifi uncovered the deliberate burial of a young child ('Mtoto') dated to roughly 78,000 years ago, alongside a continuous 78,000-year record of Middle and Later Stone Age occupation.",
+    "startYear": -76000,
+    "dateDisplay": "c. 76,000 BCE (c. 78 ka)",
+    "datePrecision": "approximate",
+    "category": "cultural",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Panga ya Saidi, Kilifi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -3.679,
+      "longitude": 39.736
+    },
+    "latitude": -3.679,
+    "longitude": 39.736,
+    "entities": ["National Museums of Kenya", "Max Planck Institute for the Science of Human History"],
+    "evidenceNotes": "Optically stimulated luminescence (OSL) dating places the burial stratum around 78,300 ± 4,100 years ago.",
+    "significance": "Provides the earliest secure evidence of intentional mortuary behavior by Homo sapiens in Africa.",
+    "sources": [
+      {
+        "id": "src-ke-panga-nature",
+        "title": "Earliest known human burial in Africa",
+        "authorOrInstitution": "Nature / Martinón-Torres, Ndiema et al.",
+        "year": 2021,
+        "url": "https://www.nature.com/articles/s41586-021-03457-8",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-nataruk-turkana",
+    "title": "Nataruk Late Pleistocene Forager Site",
+    "description": "On the ancient marshy margin of Lake Turkana, skeletal remains of hunter-gatherers dated to around 10,000 years ago preserve evidence of inter-group violence among mobile foragers alongside obsidian and bone harpoon technology.",
+    "startYear": -8000,
+    "dateDisplay": "c. 8000 BCE (c. 10 ka)",
+    "datePrecision": "approximate",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nataruk, West Turkana",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 2.667,
+      "longitude": 35.817
+    },
+    "latitude": 2.667,
+    "longitude": 35.817,
+    "entities": ["Turkana Basin Institute", "Late Pleistocene Foragers"],
+    "evidenceNotes": "Radiocarbon and OSL estimates place the site between c. 10,500 and 9,500 years ago; scholars debate whether the fractures reflect a single raid or broader taphonomic and conflict processes.",
+    "significance": "Offers rare bioarchaeological insight into early Holocene resource competition along the fertile African Humid Period lakeshores.",
+    "sources": [
+      {
+        "id": "src-ke-nataruk-nature",
+        "title": "Inter-group violence among early Holocene hunter-gatherers of West Turkana, Kenya",
+        "authorOrInstitution": "Nature / Mirazón Lahr et al.",
+        "year": 2016,
+        "url": "https://www.nature.com/articles/nature16477",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-pastoral-neolithic-rift",
+    "title": "Pastoral Neolithic and Elmenteitan Herding Societies",
+    "description": "Beginning around 3000–2500 BCE, early herding communities—associated archaeologically with the Savanna Pastoral Neolithic and Elmenteitan traditions—established cattle, sheep, and goat pastoralism across the Lake Turkana basin and Central Rift Valley (including Hyrax Hill and Nakuru).",
+    "startYear": -3000,
+    "endYear": -1000,
+    "dateDisplay": "c. 3000–1000 BCE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Central Rift Valley (Hyrax Hill & Nakuru Basin)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.285,
+      "longitude": 36.103
+    },
+    "latitude": -0.285,
+    "longitude": 36.103,
+    "entities": ["Savanna Pastoral Neolithic Communities", "Elmenteitan Tradition", "Early Cushitic-Speaking Herders"],
+    "evidenceNotes": "Archaeological assemblages and ancient DNA indicate gradual interaction between northern pastoralists and indigenous East African foragers rather than abrupt population replacement.",
+    "significance": "Introduced food production, obsidian blade exchange, and stone bowl traditions across the Kenyan Rift.",
+    "sources": [
+      {
+        "id": "src-ke-nmk-hyrax",
+        "title": "Hyrax Hill Prehistoric Site and Museum",
+        "authorOrInstitution": "National Museums of Kenya",
+        "url": "https://museums.or.ke/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-namoratunga-pillars",
+    "title": "Namoratunga Megalithic Pillar Sites of Turkana",
+    "description": "Early pastoralist communities around Lake Turkana erected basalt pillar cemeteries and stone circles, including Namoratunga II (Kalokol), reflecting shared mortuary architecture and regional social cohesion among nomadic herders.",
+    "startYear": -300,
+    "dateDisplay": "c. 300 BCE",
+    "datePrecision": "approximate",
+    "category": "cultural",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Namoratunga, West Turkana",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 3.428,
+      "longitude": 35.803
+    },
+    "latitude": 3.428,
+    "longitude": 35.803,
+    "entities": ["Turkana Basin Pastoralists"],
+    "evidenceNotes": "While a 1978 study proposed archaeoastronomical alignments to a Cushitic calendar, subsequent re-evaluations emphasize uncertainty in both pillar dating (spanning c. 3000–300 BCE across Turkana pillar sites) and astronomical hypotheses.",
+    "significance": "Demonstrates monumental communal ritual architecture built by mobile pastoral societies in northern Kenya.",
+    "sources": [
+      {
+        "id": "src-ke-namoratunga-biea",
+        "title": "Turkana Basin Pillar Sites and Pastoralist Archaeology",
+        "authorOrInstitution": "British Institute in Eastern Africa (Azania)",
+        "url": "https://biea.ac.uk/",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-ironworking-bantu-expansion",
+    "title": "Early Ironworking and Bantu-Speaking Agricultural Settlement",
+    "description": "Between roughly 500 BCE and 500 CE, iron-smelting agricultural communities producing Urewe and Kwale ceramics settled around the Lake Victoria basin, the coastal hinterland, and highland margins, interacting with Cushitic pastoralists and hunter-gatherers.",
+    "startYear": -500,
+    "endYear": 500,
+    "dateDisplay": "c. 500 BCE–500 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Lake Victoria Basin & Kwale Hinterland",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.091,
+      "longitude": 34.768
+    },
+    "latitude": -0.091,
+    "longitude": 34.768,
+    "entities": ["Early Bantu-Speaking Communities", "Urewe & Kwale Ceramic Traditions"],
+    "evidenceNotes": "Linguistic and ceramic evidence indicates multi-century gradual settlement, linguistic borrowing, and technological exchange rather than a single rapid migration wave.",
+    "significance": "Established iron metallurgy, sorghum/millet cultivation, and foundational linguistic lineages across western, central, and coastal Kenya.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-v2-iron",
+        "title": "General History of Africa, Vol. II: The Spread of Ironworking in East Africa",
+        "authorOrInstitution": "UNESCO",
+        "year": 1981,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184265",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-sirikwa-hollows",
+    "title": "Sirikwa Hollows and Highland Pastoral Architecture",
+    "description": "Across the Uasin Gishu plateau, Western Highlands, and Central Rift (including Hyrax Hill and Lanet), pastoral communities constructed sunken, stockaded circular enclosures ('Sirikwa hollows') to protect livestock herds from raids and predators.",
+    "startYear": 1200,
+    "endYear": 1700,
+    "dateDisplay": "c. 1200–1700 CE",
+    "datePrecision": "range",
+    "category": "cultural",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Western Highlands & Central Rift (Lanet / Uasin Gishu)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.514,
+      "longitude": 35.27
+    },
+    "latitude": 0.514,
+    "longitude": 35.27,
+    "entities": ["Early Kalenjin-Speaking Communities", "Sirikwa Pastoralists"],
+    "evidenceNotes": "Archaeological consensus links the Sirikwa pattern primarily to ancestral Kalenjin-speaking highland pastoralists prior to the 18th-century expansion of Maasai plains pastoralism.",
+    "significance": "Reveals specialized highland pastoral engineering and defensive settlement design across Kenya's Rift escarpments.",
+    "sources": [
+      {
+        "id": "src-ke-biea-sirikwa",
+        "title": "The Sirikwa Holes of the Western Highlands of Kenya",
+        "authorOrInstitution": "British Institute in Eastern Africa / J. E. G. Sutton",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-thimlich-ohinga",
+    "title": "Construction of Thimlich Ohinga Stone Enclosures",
+    "description": "Communities near the eastern shore of Lake Victoria constructed massive dry-stone walled settlements (ohingni) using interlocking basalt boulders without mortar, serving as fortified homesteads, livestock kraals, and craft centers.",
+    "startYear": 1400,
+    "endYear": 1600,
+    "dateDisplay": "c. 1400–1600 CE",
+    "datePrecision": "range",
+    "category": "cultural",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Thimlich Ohinga, Migori",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.992,
+      "longitude": 34.326
+    },
+    "latitude": -0.992,
+    "longitude": 34.326,
+    "entities": ["Early Bantu & Luo Lake Victoria Communities", "National Museums of Kenya"],
+    "evidenceNotes": "Oral traditions and archaeology indicate sequential occupation and modification by Bantu-speaking builders and later incoming Luo-speaking clans.",
+    "significance": "Inscribed as a UNESCO World Heritage Site; the largest and best-preserved traditional dry-stone enclosure complex in the Lake Victoria region.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-thimlich",
+        "title": "Thimlich Ohinga Archaeological Site",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1450/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-gedi-ruins-florescence",
+    "title": "Florescence of the Swahili Stone Town of Gedi",
+    "description": "Nestled in the coastal Arabuko-Sokoke forest south of Malindi, Gedi developed into a prosperous walled Swahili town with a Great Mosque, palace, pillar tombs, domestic coral-stone houses, and water management systems linked to Indian Ocean trade.",
+    "startYear": 1200,
+    "endYear": 1600,
+    "dateDisplay": "c. 1200–1600 CE",
+    "datePrecision": "range",
+    "category": "cultural",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Gedi, Kilifi County",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -3.309,
+      "longitude": 40.017
+    },
+    "latitude": -3.309,
+    "longitude": 40.017,
+    "entities": ["Swahili Urban Communities"],
+    "evidenceNotes": "Imported Ming porcelain, glass beads, and coins date Gedi's peak to the 14th–16th centuries; reasons for its 17th-century abandonment remain debated (falling water tables, trade shifts, and regional raids).",
+    "significance": "Inscribed as a UNESCO World Heritage Site (2024), illustrating sophisticated urban planning on the Kenyan coast.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-gedi",
+        "title": "The Historic Town and Archaeological Site of Gedi",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1720/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-lamu-old-town",
+    "title": "Emergence of Lamu Old Town and Swahili Maritime Architecture",
+    "description": "On Lamu Island in northern coastal Kenya, Swahili builders developed enduring coral-stone and mangrove-timber urban architecture, carved wooden doors, and centers of Islamic scholarship and dhow shipbuilding.",
+    "startYear": 1370,
+    "dateDisplay": "c. 1370 CE",
+    "datePrecision": "approximate",
+    "category": "cultural",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Lamu Island",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -2.271,
+      "longitude": 40.902
+    },
+    "latitude": -2.271,
+    "longitude": 40.902,
+    "entities": ["Swahili Artisans & Scholars", "Lamu Archipelago Polities"],
+    "evidenceNotes": "While coastal settlement in the Lamu Archipelago (including Shanga and Manda) dates back to the 8th–9th centuries, the standing core of Lamu Old Town consolidates from the late 14th century onward.",
+    "significance": "Oldest and best-preserved continuously inhabited Swahili settlement in East Africa.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-lamu",
+        "title": "Lamu Old Town",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1055/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-zheng-he-malindi",
+    "title": "Ming Maritime Expeditions of Zheng He Reach Malindi",
+    "description": "During China's fifth and sixth Ming treasure voyages, Admiral Zheng He's fleet visited Malindi on the Kenyan coast, following diplomatic exchanges in which Malindi envoys had sent a giraffe to the Ming imperial court in 1414–1415.",
+    "startYear": 1417,
+    "endYear": 1419,
+    "dateDisplay": "1417–1419 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Malindi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -3.219,
+      "longitude": 40.117
+    },
+    "latitude": -3.219,
+    "longitude": 40.117,
+    "entities": ["Sultanate of Malindi", "Admiral Zheng He", "Ming Dynasty"],
+    "significance": "Demonstrated the Kenyan coast's integration into transoceanic diplomacy linking East Africa and East Asia.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-malindi",
+        "title": "Malindi & Zheng He Voyages",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Malindi",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-luo-winam-settlement",
+    "title": "River-Lake Nilotic (Luo) Settlement around the Winam Gulf",
+    "description": "Over several generations between roughly 1500 and 1700 CE, Luo-speaking groups migrating south along the Nile corridor settled around the Winam Gulf of Lake Victoria, integrating fishing, pastoralism, and grain agriculture while interacting with neighboring Bantu and Highland Nilotic groups.",
+    "startYear": 1500,
+    "endYear": 1700,
+    "dateDisplay": "c. 1500–1700 CE",
+    "datePrecision": "range",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Winam Gulf, Nyanza (Ramogi Hill & Lake Victoria Shore)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.096,
+      "longitude": 34.253
+    },
+    "latitude": -0.096,
+    "longitude": 34.253,
+    "entities": ["Luo Clans (Joka-Jok, Joka-Owiny, Joka-Omolo)"],
+    "evidenceNotes": "Chronology reconstructed by historian B. A. Ogot from clan genealogies and oral histories; settlement unfolded incrementally over centuries with substantial cultural exchange.",
+    "significance": "Shaped the political, linguistic, and ecological landscape of western Kenya's Lake Victoria basin.",
+    "sources": [
+      {
+        "id": "src-ke-ogot-luo",
+        "title": "History of the Southern Luo, Vol. I: Migration and Settlement, 1500–1900",
+        "authorOrInstitution": "B. A. Ogot / East African Publishing House",
+        "year": 1967,
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-fort-jesus-construction",
+    "title": "Construction of Fort Jesus in Mombasa",
+    "description": "Designed by Italian military architect Giovanni Battista Cairati for King Philip I of Portugal (Philip II of Spain), Fort Jesus was erected on Mombasa Island's coral ridge to guard the harbor and enforce Portuguese customs control along the Swahili coast.",
+    "startYear": 1593,
+    "endYear": 1596,
+    "dateDisplay": "1593–1596 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mombasa Island",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -4.063,
+      "longitude": 39.68
+    },
+    "latitude": -4.063,
+    "longitude": 39.68,
+    "entities": ["Portuguese Estado da Índia", "Swahili & Mijikenda Communities of Mombasa"],
+    "significance": "Became the focal point of military and commercial contention on the East African coast for over a century.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-fort-jesus-1593",
+        "title": "Fort Jesus, Mombasa",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1295/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-kikuyu-highlands-mbari",
+    "title": "Kikuyu Highland Settlement and Mbari Land Governance",
+    "description": "Between roughly the 17th and 19th centuries, Kikuyu-speaking agricultural communities cleared and cultivated the fertile ridges of central Kenya south of Mount Kenya, organizing decentralized governance through lineage land units (mbari), age-sets (riika), and councils of elders (kiama).",
+    "startYear": 1600,
+    "endYear": 1850,
+    "dateDisplay": "c. 1600–1850 CE",
+    "datePrecision": "range",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Central Highlands (Murang'a, Nyeri & Kiambu)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.721,
+      "longitude": 37.152
+    },
+    "latitude": -0.721,
+    "longitude": 37.152,
+    "entities": ["Kikuyu Communities", "Mbari Landholders", "Okiek (Dorobo) Forest Neighbors"],
+    "evidenceNotes": "Historical linguistics and oral traditions document gradual southward ridge-by-ridge settlement and land transactions with Okiek forest communities rather than a single founding date.",
+    "significance": "Created dense, productive highland agriculture and decentralized elder-council governance that later became central to anti-colonial land struggles.",
+    "sources": [
+      {
+        "id": "src-ke-muriuki-kikuyu",
+        "title": "A History of the Kikuyu, 1500–1900",
+        "authorOrInstitution": "Godfrey Muriuki / Oxford University Press",
+        "year": 1974,
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-wanga-kingdom-formation",
+    "title": "Formation and Consolidation of the Wanga Kingdom",
+    "description": "Among the Abaluhya communities of western Kenya, the Wanga polity developed a centralized hereditary monarchy under the title Nabongo, centered along the Nzoia River at Elureko (later Mumias), administering justice, tribute, and regional trade.",
+    "startYear": 1600,
+    "endYear": 1880,
+    "dateDisplay": "c. 1600–1880 CE",
+    "datePrecision": "range",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Elureko (Mumias), Western Kenya",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.335,
+      "longitude": 34.487
+    },
+    "latitude": 0.335,
+    "longitude": 34.487,
+    "entities": ["Wanga Kingdom", "Luhya Communities", "Nabongo Dynasty"],
+    "evidenceNotes": "Early regnal chronologies rely on royal genealogies collected by historians such as Gideon Were; institutional centralization intensified markedly in the 18th and 19th centuries.",
+    "significance": "Stood out as the most centralized monarchical state in pre-colonial western Kenya.",
+    "sources": [
+      {
+        "id": "src-ke-were-abaluyia",
+        "title": "A History of the Abaluyia of Western Kenya, c. 1500–1930",
+        "authorOrInstitution": "Gideon S. Were / East African Publishing House",
+        "year": 1967,
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-maasai-rift-expansion",
+    "title": "Maasai Pastoral Expansion across the Rift Valley",
+    "description": "Plains Nilotic Maasai-speaking pastoralists expanded southward from the Lake Turkana corridor across the Rift Valley grasslands, organizing society around age-sets (ilmurran warriors and elders), ritual leadership (oloiboni), and extensive cattle grazing networks.",
+    "startYear": 1650,
+    "endYear": 1850,
+    "dateDisplay": "c. 1650–1850 CE",
+    "datePrecision": "range",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Rift Valley Grasslands (Laikipia to Kajiado)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.25,
+      "longitude": 36.35
+    },
+    "latitude": -1.25,
+    "longitude": 36.35,
+    "entities": ["Maasai Sections", "Oloiboni Leadership"],
+    "evidenceNotes": "Historical accounts emphasize dynamic trade, intermarriage, and ecological interdependence between Maasai pastoralists and highland farmers alongside periodic grazing competition.",
+    "significance": "Defined the pastoral ecology and geopolitical balance of the central and southern Rift Valley prior to colonial partitioning.",
+    "sources": [
+      {
+        "id": "src-ke-oxford-maasai",
+        "title": "Being Maasai: Ethnicity and Identity in East Africa",
+        "authorOrInstitution": "Thomas Spear & Richard Waller / Oxford & James Currey",
+        "year": 1993,
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-mazrui-mombasa",
+    "title": "Mazrui Dynasty Autonomy in Mombasa",
+    "description": "Following the 1698 expulsion of the Portuguese, the Omani-appointed Mazrui governors established quasi-independent rule in Mombasa, resisting Muscat's authority for nearly a century and forging alliances with neighboring Mijikenda communities and Pemba.",
+    "startYear": 1735,
+    "endYear": 1837,
+    "dateDisplay": "1735–1837 CE",
+    "datePrecision": "range",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mombasa",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -4.055,
+      "longitude": 39.672
+    },
+    "latitude": -4.055,
+    "longitude": 39.672,
+    "entities": ["Mazrui Dynasty", "Mijikenda Kaya Communities", "Omani Sultanate"],
+    "significance": "Illustrated coastal urban autonomy and the strategic importance of Mombasa before Omani Busaidi consolidation.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-mombasa",
+        "title": "Mombasa — Historical Overview",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Mombasa",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-kamba-long-distance-trade",
+    "title": "Kamba Long-Distance Interior–Coast Trade Networks",
+    "description": "Kamba merchants—including prominent figures such as Chief Kivoi wa Mwendwa—pioneered organized ivory, honey, iron, and bead trading routes linking central Kenya and Mount Kenya with Mombasa and the Swahili coast decades before European expeditions.",
+    "startYear": 1750,
+    "endYear": 1880,
+    "dateDisplay": "c. 1750–1880 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Ukambani (Kitui & Machakos) to Mombasa Corridor",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.367,
+      "longitude": 38.01
+    },
+    "latitude": -1.367,
+    "longitude": 38.01,
+    "entities": ["Kamba Traders", "Chief Kivoi wa Mwendwa", "Swahili Coastal Merchants"],
+    "significance": "Built the commercial infrastructure that integrated interior Kenyan economies with Indian Ocean markets.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-v6-ea",
+        "title": "General History of Africa, Vol. VI: East Africa in the Nineteenth Century",
+        "authorOrInstitution": "UNESCO",
+        "year": 1989,
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000184299",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-nandi-kalenjin-consolidation",
+    "title": "Consolidation of the Nandi and Kalenjin Highland Polities",
+    "description": "Nandi and allied Kalenjin communities in the western Rift highlands consolidated territorial councils (pororiet) and adopted the ritual-strategic office of the Orkoiyot in the 19th century, emerging as a formidable highland power as plains pastoralism weakened.",
+    "startYear": 1750,
+    "endYear": 1890,
+    "dateDisplay": "c. 1750–1890 CE",
+    "datePrecision": "range",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Nandi Hills & Western Rift Escarpment",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.104,
+      "longitude": 35.177
+    },
+    "latitude": 0.104,
+    "longitude": 35.177,
+    "entities": ["Nandi Community", "Kalenjin Communities", "Orkoiyot Institution"],
+    "significance": "Forged the cohesive social and military organization that later sustained a decade-long resistance against British colonial conquest.",
+    "sources": [
+      {
+        "id": "src-ke-oxford-kalenjin",
+        "title": "Kalenjin & Nandi History in Western Kenya",
+        "authorOrInstitution": "Oxford Research Encyclopedia of African History",
+        "url": "https://oxfordre.com/africanhistory",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-omani-coastal-consolidation",
+    "title": "Omani Busaidi Consolidation along the Kenyan Coast",
+    "description": "Sultan Seyyid Said of Oman deposed the Mazrui rulers of Mombasa in 1837 and transferred his capital to Zanzibar in 1840, unifying coastal customs administration, expanding plantation agriculture at Malindi and Lamu, and intensifying caravan trade into the interior.",
+    "startYear": 1837,
+    "endYear": 1840,
+    "dateDisplay": "1837–1840 CE",
+    "datePrecision": "range",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mombasa, Malindi & Coastal Strip",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -4.043,
+      "longitude": 39.668
+    },
+    "latitude": -4.043,
+    "longitude": 39.668,
+    "entities": ["Sultan Seyyid Said", "Omani Sultanate of Zanzibar", "Swahili Coastal Cities"],
+    "significance": "Reconfigured coastal political sovereignty and created the ten-mile coastal strip legal framework later contested during colonial and independence negotiations.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-seyyid",
+        "title": "Sa'id ibn Sultan & Omani East Africa",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Said-ibn-Sultan",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-iloikop-wars",
+    "title": "Iloikop Wars and Rift Valley Ecological Crises",
+    "description": "Prolonged internecine conflicts among Maasai pastoralist sections (the Iloikop wars), compounded in the 1880s–1890s by rinderpest cattle epizootics, smallpox, and drought, severely disrupted Rift Valley herds and altered regional power balances.",
+    "startYear": 1840,
+    "endYear": 1890,
+    "dateDisplay": "c. 1840–1890 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Central & Southern Rift Valley",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.717,
+      "longitude": 36.431
+    },
+    "latitude": -0.717,
+    "longitude": 36.431,
+    "entities": ["Maasai Sections", "Laikipiak", "Purko", "Oloiboni Mbatian"],
+    "evidenceNotes": "Scholars emphasize that colonial narratives of 'empty' Rift lands misrepresented temporary depopulation caused by war and rinderpest in the 1890s.",
+    "significance": "Explains the sudden vulnerability of Rift Valley grazing lands to British settler alienation at the turn of the 20th century.",
+    "sources": [
+      {
+        "id": "src-ke-waller-maasai",
+        "title": "Emutai: Crisis and Response in Maasailand 1883–1902",
+        "authorOrInstitution": "Richard Waller / The Ecology of Survival (Academic)",
+        "year": 1988,
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-caravan-routes-19thc",
+    "title": "Expansion of Interior–Coast Caravan Networks",
+    "description": "Swahili, Arab, and African-led caravans expanded along northern routes from Mombasa and Pangani through Taita, Ukambani, Kikuyuland, and Lake Baringo toward Mumias and Buganda, transforming ivory trade, local currencies, and political alliances.",
+    "startYear": 1840,
+    "endYear": 1890,
+    "dateDisplay": "c. 1840–1890 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Taita Hills & Tsavo Caravan Corridor",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -3.396,
+      "longitude": 38.356
+    },
+    "latitude": -3.396,
+    "longitude": 38.356,
+    "entities": ["Swahili Caravan Leaders", "Taita & Kamba Guides", "Zanzibar Financiers"],
+    "significance": "Mapped the interior corridors later followed by European explorers, missionaries, and the Uganda Railway.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-v6-caravans",
+        "title": "General History of Africa, Vol. VI: Caravan Trade in East Africa",
+        "authorOrInstitution": "UNESCO",
+        "year": 1989,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-rabai-mission-krapf",
+    "title": "Founding of Rabai Mission Station and Kiswahili Lexicography",
+    "description": "Church Missionary Society missionary Johann Ludwig Krapf, later joined by Johannes Rebmann, established the first Christian mission station in Kenya at Rabai near Mombasa in 1846, producing the first Kiswahili dictionary and documenting inland geography including Mount Kenya (1849).",
+    "startYear": 1846,
+    "dateDisplay": "1846 CE",
+    "datePrecision": "exact",
+    "category": "religious",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Rabai, Kilifi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -3.931,
+      "longitude": 39.569
+    },
+    "latitude": -3.931,
+    "longitude": 39.569,
+    "entities": ["Johann Ludwig Krapf", "Johannes Rebmann", "Church Missionary Society", "Mijikenda (Rabai) Community"],
+    "significance": "Marked the start of formal European missionary education in Kenya and early print standardization of Kiswahili.",
+    "sources": [
+      {
+        "id": "src-ke-nmk-rabai",
+        "title": "Rabai Museum and Historical Mission",
+        "authorOrInstitution": "National Museums of Kenya",
+        "url": "https://museums.or.ke/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-nabongo-mumia-reign",
+    "title": "Reign of Nabongo Mumia and Wanga Diplomacy",
+    "description": "Succeeding his father Shiundu in 1882, Nabongo Mumia transformed Mumias into a strategic caravan and administrative crossroads in western Kenya, negotiating pragmatic alliances with coastal traders and subsequently the British colonial administration.",
+    "startYear": 1882,
+    "endYear": 1949,
+    "dateDisplay": "1882–1949 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mumias, Western Kenya",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.335,
+      "longitude": 34.487
+    },
+    "latitude": 0.335,
+    "longitude": 34.487,
+    "entities": ["Nabongo Mumia", "Wanga Kingdom", "Imperial British East Africa Company"],
+    "significance": "Demonstrated African diplomatic agency during colonial encroachment, with Wanga agents later serving across western Kenya's early colonial districts.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-mumia",
+        "title": "Mumia, Nabongo of Wanga",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Mumia",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-anglo-german-agreements",
+    "title": "Anglo-German Agreements Partitioning East Africa",
+    "description": "Through the treaties of 1886 and 1890 (Heligoland-Zanzibar Treaty), Britain and Germany partitioned East Africa into colonial spheres of influence without African consultation, drawing the southern border separating modern Kenya and Tanzania.",
+    "startYear": 1886,
+    "endYear": 1890,
+    "dateDisplay": "1886–1890 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "East African Colonial Sphere Boundary",
+      "modernCountry": "Kenya / Tanzania",
+      "region": "east-africa",
+      "latitude": -3.1,
+      "longitude": 37.6
+    },
+    "latitude": -3.1,
+    "longitude": 37.6,
+    "entities": ["British Empire", "German Empire", "Sultanate of Zanzibar"],
+    "significance": "Established the arbitrary imperial borders that divided communities such as the Maasai and Kuria across colonial territories.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-heligoland",
+        "title": "Anglo-German Agreements of 1886 and 1890",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/event/Heligoland-Zanzibar-Treaty",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-ibeac-charter-1888",
+    "title": "Chartering of the Imperial British East Africa Company (IBEAC)",
+    "description": "Led by Sir William Mackinnon, the IBEAC received a British royal charter to administer trade, treaties, and infrastructure from the coast toward Uganda, establishing forts at Machakos and Dagoretti before financial collapse in 1895.",
+    "startYear": 1888,
+    "dateDisplay": "3 September 1888 CE",
+    "datePrecision": "exact",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mombasa & Machakos Fort",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.517,
+      "longitude": 37.263
+    },
+    "latitude": -1.517,
+    "longitude": 37.263,
+    "entities": ["Imperial British East Africa Company", "Sir William Mackinnon"],
+    "significance": "Served as the commercial precursor to direct British Crown colonization of Kenya.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-ibeac",
+        "title": "Imperial British East Africa Company",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Imperial-British-East-Africa-Company",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-british-protectorate-1895",
+    "title": "Establishment of the British East Africa Protectorate",
+    "description": "Following the insolvency of the IBEAC, the British government formally proclaimed the East Africa Protectorate on 1 July 1895, initiating direct imperial administration over the territory that would become the Colony and Protectorate of Kenya in 1920.",
+    "startYear": 1895,
+    "dateDisplay": "1 July 1895 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mombasa (Initial Administrative Headquarters)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -4.043,
+      "longitude": 39.668
+    },
+    "latitude": -4.043,
+    "longitude": 39.668,
+    "entities": ["British Foreign Office", "East Africa Protectorate"],
+    "significance": "Began 68 years of formal British colonial rule over Kenya.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-kenya-col",
+        "title": "Kenya: The Colonial Period",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Kenya/The-colonial-period",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-nandi-resistance-koitalel",
+    "title": "Nandi Resistance Led by Koitalel arap Samoei",
+    "description": "For a decade, the Nandi under Orkoiyot Koitalel arap Samoei waged sustained guerrilla resistance against British colonial occupation and Uganda Railway encroachment, ending only after British officer Richard Meinertzhagen assassinated Koitalel during a truce meeting in October 1905.",
+    "startYear": 1895,
+    "endYear": 1905,
+    "dateDisplay": "1895–1905 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nandi Hills & Kapsabet",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.203,
+      "longitude": 35.105
+    },
+    "latitude": 0.203,
+    "longitude": 35.105,
+    "entities": ["Koitalel arap Samoei", "Nandi Warriors", "King's African Rifles"],
+    "significance": "Stood as one of the longest and most organized primary armed resistances to British conquest in East Africa.",
+    "sources": [
+      {
+        "id": "src-ke-nmk-koitalel",
+        "title": "Koitalel Samoei Mausoleum and Museum",
+        "authorOrInstitution": "National Museums of Kenya",
+        "url": "https://museums.or.ke/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-uganda-railway-nairobi",
+    "title": "Construction of the Uganda Railway and Founding of Nairobi",
+    "description": "Built from Mombasa to Port Florence (Kisumu) on Lake Victoria using over 32,000 indentured laborers primarily from British India alongside African workers, the railway reached the Maasai watering place of Enkare Nyrobi in 1899, founding Nairobi as its depot and future colonial capital.",
+    "startYear": 1896,
+    "endYear": 1901,
+    "dateDisplay": "1896–1901 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Mombasa–Nairobi–Kisumu Railway Line",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.292,
+      "longitude": 36.822
+    },
+    "latitude": -1.292,
+    "longitude": 36.822,
+    "entities": ["Uganda Railway", "South Asian Indentured Workers", "British Colonial Administration"],
+    "significance": "Transformed Kenya's urban geography, established Nairobi, created the South Asian Kenyan community, and spurred British pressure for European settler farming to recoup railway costs.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-railway",
+        "title": "Uganda Railway",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Uganda-Railway",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-crown-lands-white-highlands",
+    "title": "Crown Lands Ordinances and Alienation of the Highlands",
+    "description": "Through the 1902 and 1915 Crown Lands Ordinances and the 1904/1911 Maasai Agreements, the colonial state declared vast expanses of fertile Rift Valley and Central Highland land 'Crown Land' reserved for European settlers, confining African communities to overcrowded 'Native Reserves' and squatter labor.",
+    "startYear": 1902,
+    "endYear": 1915,
+    "dateDisplay": "1902–1915 CE",
+    "datePrecision": "range",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Central & Rift Valley Highlands (Naivasha, Nyeri & Nakuru)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.717,
+      "longitude": 36.431
+    },
+    "latitude": -0.717,
+    "longitude": 36.431,
+    "entities": ["British Colonial Legislative Council", "Kikuyu, Maasai & Kalenjin Landholders", "European Settlers"],
+    "significance": "Created the structural land dispossession, kipande labor pass system, and economic grievances that fueled decades of Kenyan nationalism.",
+    "sources": [
+      {
+        "id": "src-ke-oxford-settler",
+        "title": "Settler Colonialism and Land Alienation in Kenya",
+        "authorOrInstitution": "Oxford Research Encyclopedia of African History",
+        "url": "https://oxfordre.com/africanhistory",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "kenya-mekatilili-giriama-resistance",
+    "title": "Mekatilili wa Menza and the Giriama Resistance",
+    "description": "Giriama leader Mekatilili wa Menza mobilized coastal hinterland communities against British hut taxation, forced labor recruitment, and encroachment on sacred Kaya forests, leading a defiant resistance campaign across Kilifi before her arrest and exile.",
+    "startYear": 1913,
+    "endYear": 1914,
+    "dateDisplay": "1913–1914 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Kaya Fungo & Kilifi Hinterland",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -3.792,
+      "longitude": 39.509
+    },
+    "latitude": -3.792,
+    "longitude": 39.509,
+    "entities": ["Mekatilili wa Menza", "Wanje wa Mwadori Kola", "Giriama Community"],
+    "significance": "Celebrated as a pioneering woman-led anti-colonial movement defending coastal autonomy and sacred ecological heritage.",
+    "sources": [
+      {
+        "id": "src-ke-unesco-kaya",
+        "title": "Sacred Mijikenda Kaya Forests",
+        "authorOrInstitution": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1231/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-harry-thuku-eaa-1922",
+    "title": "Harry Thuku, the East African Association, and the 1922 Nairobi Protest",
+    "description": "Harry Thuku co-founded the multi-ethnic East African Association (1921) to protest the kipande labor pass, doubled hut taxes, and wage cuts. His arrest in March 1922 sparked a mass demonstration in Nairobi—galvanized by Mary Muthoni Nyanjiru—where colonial police opened fire, killing dozens of protesters.",
+    "startYear": 1921,
+    "endYear": 1922,
+    "dateDisplay": "1921–1922 CE",
+    "datePrecision": "range",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi (Kingsway Police Lines)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.281,
+      "longitude": 36.819
+    },
+    "latitude": -1.281,
+    "longitude": 36.819,
+    "entities": ["Harry Thuku", "Mary Muthoni Nyanjiru", "East African Association"],
+    "significance": "Marked the emergence of modern trans-ethnic urban African political activism in colonial Kenya.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-thuku",
+        "title": "Harry Thuku",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Harry-Thuku",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-kau-formation-1944",
+    "title": "Formation of the Kenya African Union (KAU)",
+    "description": "Established initially as the Kenya African Study Union in 1944 alongside the appointment of Eliud Mathu as the first African member of the Legislative Council, KAU became the first colony-wide African political organization demanding constitutional rights and land restitution.",
+    "startYear": 1944,
+    "dateDisplay": "1944 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.286,
+      "longitude": 36.817
+    },
+    "latitude": -1.286,
+    "longitude": 36.817,
+    "entities": ["Kenya African Union", "Eliud Mathu", "James Gichuru", "Jomo Kenyatta"],
+    "significance": "Created the nationwide political platform that bridged early interwar associations and the independence-era nationalist movement.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-kau",
+        "title": "Kenya African Union (KAU)",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Kenya-African-Union",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-mau-mau-emergency",
+    "title": "Mau Mau Uprising and the Colonial State of Emergency",
+    "description": "Driven by land dispossession, forced labor, and political exclusion, the Kenya Land and Freedom Army (Mau Mau)—led in the forests by commanders including Dedan Kimathi—mounted an armed insurgency centered in the Mount Kenya and Aberdare regions. Governor Evelyn Baring declared a State of Emergency in October 1952.",
+    "startYear": 1952,
+    "endYear": 1960,
+    "dateDisplay": "1952–1960 CE",
+    "datePrecision": "range",
+    "category": "military",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Aberdare Range, Mount Kenya Forests & Central Province",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.416,
+      "longitude": 36.7
+    },
+    "latitude": -0.416,
+    "longitude": 36.7,
+    "entities": ["Kenya Land and Freedom Army (Mau Mau)", "Dedan Kimathi", "British Colonial Government"],
+    "evidenceNotes": "Casualty estimates remain contested across archival and demographic studies, ranging from official colonial figures (~11,500 Africans killed) to higher modern historical estimates.",
+    "significance": "Shattered the political viability of European settler rule and forced Britain onto the path toward African majority rule.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-maumau",
+        "title": "Mau Mau Uprising",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/topic/Mau-Mau",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-detention-hola-1959",
+    "title": "Emergency Detention Pipeline, Villagization, and the Hola Massacre",
+    "description": "During the State of Emergency, colonial authorities detained tens of thousands of Kenyans without trial across a network of camps and forcibly relocated over a million rural residents into fortified villages. In March 1959, the fatal beating of eleven detainees at Hola Camp provoked a major scandal in the British Parliament.",
+    "startYear": 1954,
+    "endYear": 1959,
+    "dateDisplay": "1954–1959 CE",
+    "datePrecision": "range",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Hola Detention Camp, Tana River",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.499,
+      "longitude": 40.033
+    },
+    "latitude": -1.499,
+    "longitude": 40.033,
+    "entities": ["Mau Mau Detainees", "British Colonial Administration", "UK Parliament"],
+    "evidenceNotes": "In 2013, following High Court litigation in London using previously undisclosed Foreign Office ('Hanslope Park') archives, the UK government issued a formal statement of regret and compensation to surviving detainees.",
+    "significance": "Exposed the brutality of colonial emergency rule internationally and accelerated the 1960 decision to convene constitutional talks.",
+    "sources": [
+      {
+        "id": "src-ke-uk-archives-hola",
+        "title": "Kenya Emergency & Hola Camp Records (FCO 141)",
+        "authorOrInstitution": "The National Archives (UK) / Oxford Historical Scholarship",
+        "url": "https://www.nationalarchives.gov.uk/",
+        "type": "archive"
+      }
+    ]
+  },
+  {
+    "id": "kenya-lancaster-house-1960",
+    "title": "Lancaster House Constitutional Conferences",
+    "description": "Three constitutional conferences held between 1960 and 1963 brought together Kenyan nationalist delegates (KANU and KADU, including Tom Mboya, Jaramogi Oginga Odinga, Ronald Ngala, and Jomo Kenyatta) with British officials to negotiate universal franchise, regionalism (majimbo), and the independence constitution.",
+    "startYear": 1960,
+    "endYear": 1963,
+    "dateDisplay": "1960–1963 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Nairobi Delegations (Negotiated at Lancaster House, London)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.292,
+      "longitude": 36.822
+    },
+    "latitude": -1.292,
+    "longitude": 36.822,
+    "entities": ["KANU", "KADU", "Tom Mboya", "Jaramogi Oginga Odinga", "Ronald Ngala", "Jomo Kenyatta"],
+    "significance": "Established the constitutional framework for Kenya's transition to internal self-government (Madaraka, June 1963) and full independence (Jamhuri, December 1963).",
+    "sources": [
+      {
+        "id": "src-ke-britannica-lancaster",
+        "title": "Kenya: The Road to Independence",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Kenya/Independence",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-republic-1964",
+    "title": "Establishment of the Republic of Kenya",
+    "description": "Exactly one year after independence, Kenya became a republic on 12 December 1964, abolishing the office of Governor-General, transitioning from a parliamentary dominion to an executive presidency under Jomo Kenyatta, and dissolving regional majimbo assemblies after KADU merged into KANU.",
+    "startYear": 1964,
+    "dateDisplay": "12 December 1964 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.292,
+      "longitude": 36.822
+    },
+    "latitude": -1.292,
+    "longitude": 36.822,
+    "entities": ["Jomo Kenyatta", "Jaramogi Oginga Odinga", "KANU", "Republic of Kenya"],
+    "significance": "Centralized executive power in Nairobi, setting the constitutional trajectory of Kenya for the next four decades.",
+    "sources": [
+      {
+        "id": "src-ke-kenyalaw-1964",
+        "title": "Constitution of Kenya (Amendment) Act, 1964",
+        "authorOrInstitution": "National Council for Law Reporting (Kenya Law)",
+        "url": "https://kenyalaw.org/",
+        "type": "archive"
+      }
+    ]
+  },
+  {
+    "id": "kenya-sessional-paper-10-1965",
+    "title": "Sessional Paper No. 10 on African Socialism and Planning",
+    "description": "Authored under Minister for Economic Planning Tom Mboya, Sessional Paper No. 10 articulated independent Kenya's mixed-economy development blueprint—combining private enterprise, foreign investment, cooperative agriculture, and state planning.",
+    "startYear": 1965,
+    "dateDisplay": "1965 CE",
+    "datePrecision": "exact",
+    "category": "economic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi (Parliament Buildings)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.289,
+      "longitude": 36.821
+    },
+    "latitude": -1.289,
+    "longitude": 36.821,
+    "entities": ["Tom Mboya", "Government of Kenya", "Parliament of Kenya"],
+    "evidenceNotes": "Historians and economists debate its legacy: while it spurred rapid post-independence GDP growth, critics note its emphasis on 'high-potential' areas deepened regional inequalities.",
+    "significance": "Defined Kenya's post-colonial economic orientation and distinguished its market-oriented path from neighboring Tanzania's Ujamaa socialism.",
+    "sources": [
+      {
+        "id": "src-ke-sessional10",
+        "title": "African Socialism and its Application to Planning in Kenya (Sessional Paper No. 10)",
+        "authorOrInstitution": "Government of Kenya",
+        "year": 1965,
+        "type": "primary"
+      }
+    ]
+  },
+  {
+    "id": "kenya-green-belt-movement-1977",
+    "title": "Founding of the Green Belt Movement by Wangari Maathai",
+    "description": "Biologist and civic activist Wangari Maathai founded the Green Belt Movement in 1977 under the National Council of Women of Kenya, mobilizing rural women to plant tens of millions of trees while linking environmental conservation directly to women's livelihoods and democratic governance.",
+    "startYear": 1977,
+    "dateDisplay": "1977 CE",
+    "datePrecision": "exact",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi & Central Kenya",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.275,
+      "longitude": 36.806
+    },
+    "latitude": -1.275,
+    "longitude": 36.806,
+    "entities": ["Wangari Maathai", "Green Belt Movement", "National Council of Women of Kenya"],
+    "significance": "Became one of Africa's most influential grassroots environmental and pro-democracy civic movements.",
+    "sources": [
+      {
+        "id": "src-ke-nobel-gbm",
+        "title": "Wangari Maathai — Biographical & Green Belt Movement",
+        "authorOrInstitution": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-attempted-coup-1982",
+    "title": "Attempted 1982 Coup and One-Party State Consolidation",
+    "description": "Weeks after Parliament amended Section 2A of the Constitution to make KANU the sole legal party, junior Kenya Air Force personnel mounted an unsuccessful coup attempt against President Daniel arap Moi on 1 August 1982. The aftermath ushered in tighter executive control and political crackdowns.",
+    "startYear": 1982,
+    "dateDisplay": "1 August 1982 CE",
+    "datePrecision": "exact",
+    "category": "military",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi (Eastleigh & Voice of Kenya)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.276,
+      "longitude": 36.854
+    },
+    "latitude": -1.276,
+    "longitude": 36.854,
+    "entities": ["Kenya Air Force", "Kenya Army", "President Daniel arap Moi", "KANU"],
+    "significance": "Reshaped civil-military relations and accelerated the authoritarian consolidation that prompted the 1980s–1990s 'Second Liberation' pro-democracy movement.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-moi-1982",
+        "title": "Kenya: The Moi Era",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Kenya/The-Moi-era",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-section-2a-multiparty-1991",
+    "title": "Repeal of Section 2A and Restoration of Multiparty Politics",
+    "description": "Following sustained domestic civic organizing (including the 1990 Saba Saba rallies and FORD) and international donor pressure, Parliament repealed Section 2A of the Constitution in December 1991, ending de jure one-party rule and restoring multiparty elections.",
+    "startYear": 1991,
+    "dateDisplay": "December 1991 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi (Parliament & Kamukunji Grounds)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.289,
+      "longitude": 36.821
+    },
+    "latitude": -1.289,
+    "longitude": 36.821,
+    "entities": ["FORD", "Kenneth Matiba", "Charles Rubia", "Jaramogi Oginga Odinga", "Parliament of Kenya"],
+    "significance": "Reopened pluralist political competition, independent media expansion, and constitutional reform advocacy.",
+    "sources": [
+      {
+        "id": "src-ke-kenyalaw-1991",
+        "title": "Constitution of Kenya (Amendment) (No. 2) Act, 1991",
+        "authorOrInstitution": "National Council for Law Reporting (Kenya Law)",
+        "url": "https://kenyalaw.org/",
+        "type": "archive"
+      }
+    ]
+  },
+  {
+    "id": "kenya-2002-transition-narc",
+    "title": "2002 Democratic Transition and End of KANU's 39-Year Rule",
+    "description": "In December 2002, the opposition National Rainbow Coalition (NARC) led by Mwai Kibaki won a landslide general election victory, achieving Kenya's first peaceful transfer of presidential power through the ballot box and introducing Free Primary Education in 2003.",
+    "startYear": 2002,
+    "dateDisplay": "December 2002 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi (Uhuru Park)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.29,
+      "longitude": 36.817
+    },
+    "latitude": -1.29,
+    "longitude": 36.817,
+    "entities": ["Mwai Kibaki", "National Rainbow Coalition (NARC)", "KANU"],
+    "significance": "Marked a historic milestone in East African electoral democracy and expanded public access to primary education.",
+    "sources": [
+      {
+        "id": "src-ke-britannica-kibaki",
+        "title": "Mwai Kibaki and the 2002 Kenyan Election",
+        "authorOrInstitution": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Mwai-Kibaki",
+        "type": "reference"
+      }
+    ]
+  },
+  {
+    "id": "kenya-wangari-maathai-nobel-2004",
+    "title": "Wangari Maathai Awarded the Nobel Peace Prize",
+    "description": "Professor Wangari Maathai became the first African woman to receive the Nobel Peace Prize in 2004 for her contribution to sustainable development, democracy, and peace through the Green Belt Movement.",
+    "startYear": 2004,
+    "dateDisplay": "October 2004 CE",
+    "datePrecision": "exact",
+    "category": "social",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi & Nyeri",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -0.419,
+      "longitude": 36.947
+    },
+    "latitude": -0.419,
+    "longitude": 36.947,
+    "entities": ["Wangari Maathai", "Green Belt Movement", "Norwegian Nobel Committee"],
+    "significance": "Elevated ecological stewardship and women's civic leadership as foundational pillars of peace globally.",
+    "sources": [
+      {
+        "id": "src-ke-nobel-2004",
+        "title": "The Nobel Peace Prize 2004 — Wangari Maathai",
+        "authorOrInstitution": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/peace/2004/summary/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-mpesa-launch-2007",
+    "title": "Launch of M-Pesa Mobile Money Platform",
+    "description": "Launched in Nairobi in March 2007 by Safaricom and Vodafone, M-Pesa enabled instant peer-to-peer money transfers and payments over basic mobile phones without requiring a traditional bank account, transforming financial inclusion across East Africa.",
+    "startYear": 2007,
+    "dateDisplay": "March 2007 CE",
+    "datePrecision": "exact",
+    "category": "scientific",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Nairobi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.267,
+      "longitude": 36.802
+    },
+    "latitude": -1.267,
+    "longitude": 36.802,
+    "entities": ["Safaricom", "Vodafone", "Central Bank of Kenya"],
+    "significance": "Pioneered mobile-first financial technology globally and helped establish Nairobi as a major African technology hub.",
+    "sources": [
+      {
+        "id": "src-ke-imf-mpesa",
+        "title": "Mobile Money and Financial Inclusion in Kenya (M-Pesa)",
+        "authorOrInstitution": "World Bank / Central Bank of Kenya",
+        "url": "https://www.centralbank.go.ke/",
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-post-election-crisis-2007",
+    "title": "2007–2008 Post-Election Crisis and National Accord",
+    "description": "Disputed presidential election results in December 2007 triggered widespread political and ethnic violence across parts of the Rift Valley, Nyanza, Nairobi, and Coast, claiming over 1,100 lives and displacing hundreds of thousands until African Union mediation led by Kofi Annan produced the National Accord in February 2008.",
+    "startYear": 2007,
+    "endYear": 2008,
+    "dateDisplay": "2007–2008 CE",
+    "datePrecision": "range",
+    "category": "diplomatic",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "Rift Valley (Eldoret & Nakuru) & Nairobi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.514,
+      "longitude": 35.27
+    },
+    "latitude": 0.514,
+    "longitude": 35.27,
+    "entities": ["Panel of Eminent African Personalities (Kofi Annan)", "PNU", "ODM", "African Union"],
+    "significance": "Catalyzed the Agenda Four institutional reforms that directly culminated in the 2010 Constitution.",
+    "sources": [
+      {
+        "id": "src-ke-au-accord-2008",
+        "title": "Kenya National Dialogue and Reconciliation (National Accord, 2008)",
+        "authorOrInstitution": "African Union Panel of Eminent African Personalities",
+        "year": 2008,
+        "type": "institution"
+      }
+    ]
+  },
+  {
+    "id": "kenya-constitution-2010",
+    "title": "Promulgation of the 2010 Constitution of Kenya",
+    "description": "Approved by 67% of voters in a national referendum and promulgated at Uhuru Park on 27 August 2010, the new Constitution introduced an expansive Bill of Rights, an independent Judiciary and Supreme Court, strengthened parliamentary oversight, and a devolved two-tier system of governance.",
+    "startYear": 2010,
+    "dateDisplay": "27 August 2010 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "exact",
+    "location": {
+      "name": "Uhuru Park, Nairobi",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": -1.29,
+      "longitude": 36.817
+    },
+    "latitude": -1.29,
+    "longitude": 36.817,
+    "entities": ["Committee of Experts on Constitutional Review", "Republic of Kenya"],
+    "significance": "Represented the most comprehensive constitutional restructuring of the Kenyan state since independence.",
+    "sources": [
+      {
+        "id": "src-ke-constitution-2010",
+        "title": "The Constitution of Kenya, 2010",
+        "authorOrInstitution": "National Council for Law Reporting (Kenya Law)",
+        "year": 2010,
+        "url": "https://kenyalaw.org/kl/index.php?id=398",
+        "type": "primary"
+      }
+    ]
+  },
+  {
+    "id": "kenya-devolution-counties-2013",
+    "title": "Operationalization of Devolution and 47 County Governments",
+    "description": "Following the March 2013 general election—the first held under the 2010 Constitution—47 elected County Governments and a restored Senate assumed office, decentralizing healthcare, local infrastructure, agriculture, and fiscal transfers across Kenya.",
+    "startYear": 2013,
+    "dateDisplay": "March 2013 CE",
+    "datePrecision": "exact",
+    "category": "political",
+    "region": "east-africa",
+    "country": "Kenya",
+    "locationPrecision": "regional",
+    "location": {
+      "name": "47 Counties across Kenya (Senate & County Assemblies)",
+      "modernCountry": "Kenya",
+      "region": "east-africa",
+      "latitude": 0.023,
+      "longitude": 37.906
+    },
+    "latitude": 0.023,
+    "longitude": 37.906,
+    "entities": ["Council of Governors", "Senate of Kenya", "47 County Governments"],
+    "significance": "Fundamentally redistributed public resources and local political representation from Nairobi to previously marginalized regions.",
+    "sources": [
+      {
+        "id": "src-ke-wb-devolution",
+        "title": "Devolution Without Disruption: Pathways to a Successful New Kenya",
+        "authorOrInstitution": "World Bank & Kenya Law",
+        "year": 2012,
+        "url": "https://openknowledge.worldbank.org/",
+        "type": "institution"
+      }
+    ]
+  }
+]
